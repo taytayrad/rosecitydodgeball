@@ -73,7 +73,7 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Event | `.card.event` + `.event__date` | Event list, calendar |
 | Table | `.table-wrap > .table` | Schedules, standings, pricing tiers |
 | FAQ | `details.faq` | Rules, newcomer questions (no JS needed) |
-| Hero | `.hero` + `img.hero__img` | Top of key pages: full-bleed action photo, headline on a navy fade |
+| Hero | `.hero` + `img.hero__img` | Top of key pages: full-bleed action photo, headline on a navy fade. Set `style="--focus: 68% center"` on the image to keep the subject in frame on phones. |
 | Photo card | `.card` + `img.card__media` | Leagues, events, recaps |
 | Photo | `img.photo` | Standalone outlined photo |
 | Split | `.split`, `.split--reverse` | Photo + text side by side; alternate sides down a page |
