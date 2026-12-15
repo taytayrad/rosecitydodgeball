@@ -6,6 +6,8 @@ The look comes straight from our logo, a retro embroidered **patch**: cream back
 - **Components:** `css/site.css`. Link only this file, since it imports the tokens.
 - **Live reference:** `styleguide.html`. Open it in a browser to see every component.
 - **Logo:** `assets/rcda-logo.webp` (web) and `assets/rcda-logo.png` (favicon, social, fallback).
+- **Photos:** `assets/photos/`, each in two sizes (`-800.webp`, `-1600.webp`).
+- **Script:** `js/site.js` (mobile menu only). Load it with `<script src="js/site.js" defer></script>`.
 
 ```html
 <link rel="stylesheet" href="css/site.css">
@@ -71,9 +73,28 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Event | `.card.event` + `.event__date` | Event list, calendar |
 | Table | `.table-wrap > .table` | Schedules, standings, pricing tiers |
 | FAQ | `details.faq` | Rules, newcomer questions (no JS needed) |
-| Layout | `.container`, `.section`, `--cream`, `--navy`, `.grid`, `.hero` | Page structure |
+| Hero | `.hero` + `img.hero__img` | Top of key pages: full-bleed action photo, headline on a navy fade |
+| Photo card | `.card` + `img.card__media` | Leagues, events, recaps |
+| Photo | `img.photo` | Standalone outlined photo |
+| Split | `.split`, `.split--reverse` | Photo + text side by side; alternate sides down a page |
+| Gallery | `.gallery`, `__item--tall`, `__item--wide` | Photo walls; each tile links to the full image |
+| Stats | `dl.stats` inside `.section--navy` | Big numbers (players, teams, years) |
+| Mobile menu | `button.menu-toggle` before `nav#main-nav` | Collapses nav under 768px (needs `js/site.js`) |
+| Layout | `.container`, `.section`, `--cream`, `--navy`, `.grid` | Page structure |
 
 **Skill tags must be consistent sitewide:** *Beginner friendly* (green), *All levels* (navy tint) and *Competitive* (red tint).
+
+## Photography
+
+Photos carry the site. Show real league people. Never use stock photos.
+
+- **Mix:** roughly two action shots for every social one. Action says "this is real competition," and social says "you'll make friends." Most pages should show both.
+- **Action:** mid-throw, mid-dodge, mid-catch, with the ball in frame. Tight crops beat wide shots of a mostly empty gym.
+- **Social:** group photos, team poses, handshakes and high-fives, post-game hangs. Faces and smiles matter more than sharpness.
+- **Hero photos** need a calm area at the bottom-left for the headline (the navy fade helps, but busy shots still fight the text).
+- **Alt text** describes the moment ("A player leaps against the wall to dodge two red balls"), not the file ("IMG_2718").
+- **Prepping a new photo:** export it at 800px and 1600px on the long edge as WebP (quality ~78), named by subject (`action-…`, `social-…`). Use `srcset` with both sizes and add `loading="lazy"` to everything below the hero.
+- **Credit:** if a photographer asks for credit, put it in the photo's page caption or footer. Don't crop out watermarks.
 
 ## Accessibility (non-negotiable)
 
