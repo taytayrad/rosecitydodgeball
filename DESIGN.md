@@ -6,7 +6,7 @@ The look comes straight from our logo, a retro embroidered **patch**: cream back
 - **Components:** `css/site.css`. Link only this file, since it imports the tokens.
 - **Live reference:** `styleguide.html`. Open it in a browser to see every component.
 - **Logo:** `assets/rcda-logo.webp` (web) and `assets/rcda-logo.png` (favicon, social, fallback).
-- **Photos:** `assets/photos/`, each in two sizes (`-800.webp`, `-1600.webp`).
+- **Photos:** `assets/photos/`, each in two sizes (`-800` plus `-1600` or `-1920`, WebP or JPG). `assets/photos/README.md` lists every photo with its alt text.
 - **Script:** `js/site.js` (mobile menu only). Load it with `<script src="js/site.js" defer></script>`.
 
 ```html
@@ -93,7 +93,7 @@ Photos carry the site. Show real league people. Never use stock photos.
 - **Social:** group photos, team poses, handshakes and high-fives, post-game hangs. Faces and smiles matter more than sharpness.
 - **Hero photos** need a calm area at the bottom-left for the headline (the navy fade helps, but busy shots still fight the text).
 - **Alt text** describes the moment ("A player leaps against the wall to dodge two red balls"), not the file ("IMG_2718").
-- **Prepping a new photo:** export it at 800px and 1600px on the long edge as WebP (quality ~78), named by subject (`action-…`, `social-…`). Use `srcset` with both sizes and add `loading="lazy"` to everything below the hero.
+- **Prepping a new photo:** export it at 800px and 1920px wide (JPG or WebP, around 50–300 KB), named by subject (`action-…`, `social-…`, `detail-…`). Add a row to `assets/photos/README.md` with its alt text. Use `srcset` with both sizes at their real widths, and add `loading="lazy"` to everything below the hero.
 - **Credit:** if a photographer asks for credit, put it in the photo's page caption or footer. Don't crop out watermarks.
 
 ## Accessibility (non-negotiable)
