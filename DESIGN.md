@@ -80,7 +80,7 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Gallery | `.gallery`, `__item--tall`, `__item--wide` | Photo walls; each tile links to the full image |
 | Stats | `dl.stats` inside `.section--navy` | Big numbers (players, teams, years) |
 | Announcement bar | `p.announce` (first thing in `<body>`, after the skip link) | One time-limited promo, linking straight to registration. Remove when it ends. |
-| Feature | `.feature` + `__media` / `__body`, with `.facts`, `.prices`, `.deadline` | The one event we're pushing, placed right under the hero. Remove when it ends. |
+| Feature | `.feature` + `__media` / `__body`, inside `.section--tight` | The one event we're pushing, right under the hero: name, dates, photo, buttons. Details go on the event page. Remove when it ends. |
 | Mobile menu | `button.menu-toggle` before `nav#main-nav` | Collapses nav under 768px (needs `js/site.js`) |
 | Layout | `.container`, `.section`, `--cream`, `--navy`, `.grid` | Page structure |
 
