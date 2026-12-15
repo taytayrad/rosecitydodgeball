@@ -49,6 +49,7 @@ a:hover { color: var(--navy-900); }
 .section--navy { background: var(--navy-900); color: var(--cream-50); }
 .section--navy a { color: var(--cream-200); }
 .grid { display: grid; gap: var(--space-5); grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+.grid--wide { grid-template-columns: repeat(auto-fit, minmax(min(26rem, 100%), 1fr)); }
 
 /* ===== Header / nav ===== */
 .site-header { background: var(--color-surface); border-bottom: var(--border-width-thick) solid var(--color-border); }
@@ -111,6 +112,7 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
   border: var(--border-width) solid var(--color-border);
   border-radius: var(--radius-pill);
   background: var(--color-info-bg);
+  white-space: nowrap;
 }
 .tag--newbie { background: var(--color-success-bg); }  /* Beginner friendly */
 .tag--comp   { background: var(--color-danger-bg); }   /* Competitive */
@@ -216,3 +218,17 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 /* ===== Footer ===== */
 .site-footer { background: var(--navy-900); color: var(--cream-100); padding-block: var(--space-6); font-size: var(--text-sm); }
 .site-footer a { color: var(--cream-200); }
+
+/* ===== Page helpers ===== */
+.section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-2) var(--space-5); margin-bottom: var(--space-5); }
+.section-head h2 { margin: 0; }
+.card .tag + h3 { margin-top: var(--space-3); }
+.event .btn { margin-top: var(--space-3); }
+
+/* Quick links bar for returning players */
+.quick-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); padding-block: var(--space-4); }
+.quick-links p { margin: 0 var(--space-2) 0 0; font-weight: 700; }
+
+.site-footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-4) var(--space-6); }
+.site-footer ul { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin: 0; padding: 0; list-style: none; }
+.site-footer p { margin: 0; }
