@@ -233,3 +233,33 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .site-footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-4) var(--space-6); }
 .site-footer ul { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin: 0; padding: 0; list-style: none; }
 .site-footer p { margin: 0; }
+
+/* ===== Announcement bar: time-limited promos. Delete the markup when the promo ends. ===== */
+.announce { max-width: none; margin: 0; background: var(--color-primary); color: var(--cream-50); border-bottom: var(--border-width) solid var(--color-border); text-align: center; font-size: var(--text-sm); padding: var(--space-2) var(--space-4); }
+.announce a { color: inherit; font-weight: 700; white-space: nowrap; }
+.announce a:hover { color: var(--cream-200); }
+
+/* ===== Feature: one big promoted event ===== */
+.feature { display: grid; background: var(--color-surface); border: var(--border-width-thick) solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-patch-lg); overflow: hidden; }
+.feature__media { position: relative; min-height: 16rem; border-bottom: var(--border-width-thick) solid var(--color-border); }
+.feature__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.feature__media .stamp { position: absolute; top: var(--space-4); left: var(--space-4); }
+.feature__body { min-width: 0; padding: var(--space-5); }
+.feature__body > :last-child { margin-bottom: 0; }
+@media (min-width: 48rem) {
+  .feature { grid-template-columns: 5fr 6fr; }
+  .feature__media { border-bottom: 0; border-right: var(--border-width-thick) solid var(--color-border); }
+  .feature__body { padding: var(--space-6); }
+}
+
+/* Key facts (when / where / format) */
+.facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--space-2) var(--space-4); margin: 0 0 var(--space-5); }
+.facts dt { font-weight: 700; }
+.facts dd { margin: 0; }
+
+/* Price options */
+.prices { display: flex; flex-wrap: wrap; gap: var(--space-3); margin: 0 0 var(--space-4); padding: 0; list-style: none; }
+.prices li { border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); padding: var(--space-2) var(--space-3); background: var(--cream-100); font-size: var(--text-sm); line-height: 1.3; }
+.prices strong { display: block; font: var(--text-xl) / 1 var(--font-display); }
+
+.deadline { color: var(--red-700); font-weight: 700; }
