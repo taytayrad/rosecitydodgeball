@@ -1,0 +1,83 @@
+# Rose City Dodgeball — Design Language
+
+The look comes straight from our logo, a retro embroidered **patch**: cream background, red rose, green stem and a thick navy outline. Everything on the site should feel like it could be sewn onto a gym bag.
+
+- **Tokens:** `css/tokens.css`. Colors, type, spacing and shapes live here and nowhere else.
+- **Components:** `css/site.css`. Link only this file, since it imports the tokens.
+- **Live reference:** `styleguide.html`. Open it in a browser to see every component.
+- **Logo:** `assets/rcda-logo.webp` (web) and `assets/rcda-logo.png` (favicon, social, fallback).
+
+```html
+<link rel="stylesheet" href="css/site.css">
+```
+
+## Principles
+
+1. **Fun on the outside, useful on the inside.** Personality lives in headlines, outlines and the mascot. Times, places, prices and rules are always plain and easy to scan.
+2. **Newcomers first, veterans fast.** Every page answers "can I do this?" for a first-timer (with a "New here?" callout and skill tags). Veterans get what they come back for (schedule, standings, sub signup, pay) within one click of the home page.
+3. **One loud thing per section.** Use one red button and one stamp at most. When everything shouts, nothing gets heard.
+4. **Throw hard, play kind.** We take the game seriously and keep it welcoming. Copy and visuals should never feel exclusive or intimidating.
+
+## Voice & tone
+
+| Do | Don't |
+|---|---|
+| "You don't need a team. Show up and we'll place you." | "Free agents may be assigned at the discretion of the organizers." |
+| "Bring court shoes and water." | "Proper athletic attire is required." |
+| Short sentences. Contractions. Second person ("you"). | Corporate filler: "leverage," "experience," "adrenaline-fueled world." |
+| Puns in headings only, and sparingly ("Petal to the metal"). | Puns in buttons, prices, rules or errors. |
+
+Buttons use verbs: "Register," "Buy a pass," "Sign up to sub." Avoid "Click here" and "Submit."
+
+## Color
+
+| Token | Hex | Use |
+|---|---|---|
+| `--rose-red` / `--red-500` | `#ce3635` | Primary action (Register, Pay), stamps, date headers |
+| `--red-700` | `#b02a2b` | Hover, links |
+| `--stem-green` | `#498c53` | **Decoration only.** At 3.8:1 it fails text contrast. |
+| `--green-700` | `#2f6b3a` | Secondary buttons, eyebrow labels, "beginner friendly" |
+| `--patch-navy` | `#0e2e43` | Text, borders, shadows, dark sections, footer |
+| `--navy-500` | `#4a6475` | Muted text |
+| `--patch-cream` | `#f0e0c2` | Accents, rings |
+| `--cream-50` | `#fbf6ec` | Page background |
+
+Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgrounds only.
+
+**Contrast (WCAG AA, checked):** navy on cream is 13:1, red-500 on cream is 4.6:1, red-700 on cream is 6.1:1, green-700 on cream is 5.9:1, and cream on red-500 is 4.6:1. Don't put text on `--stem-green`.
+
+## Type
+
+- **Display:** *Lilita One*, used for headings, stamps and big numbers. It's chunky and rounded like the logo lettering.
+- **Body:** *Rubik* (400/500/700), used for everything else.
+- Both load from Google Fonts in `tokens.css`. Body text is 17px. Keep line length under `--reading-width` (about 65 characters).
+
+## Shape: the patch look
+
+- **Outlines:** components get a 2px navy border (3px for the header).
+- **Hard shadow:** offset 4px 4px with no blur (`--shadow-patch`). It reads as a sticker or patch lifted off the page. Never use soft blurry shadows.
+- **Round:** buttons and tags are pills, and cards use `--radius-lg`. The **stamp** echoes the circular logo badge.
+- **Motion:** buttons and cards lift on hover and press flat on click with a slight bounce. Motion turns off under `prefers-reduced-motion`.
+
+## Components
+
+| Component | Class | Use for |
+|---|---|---|
+| Button | `.btn`, `--secondary`, `--ghost`, `--sm` | Actions. Red = primary. |
+| Card | `.card` (or `a.card` for clickable) | Leagues, offerings, organizers |
+| Tag | `.tag`, `--newbie`, `--comp`, `--full` | Skill level / status at a glance |
+| Stamp | `.stamp` | One key fact (a date, a price). Max ~8 characters on the label. |
+| Callout | `.callout`, `--newbie`, `--alert` | "New here?", notices, gym changes |
+| Event | `.card.event` + `.event__date` | Event list, calendar |
+| Table | `.table-wrap > .table` | Schedules, standings, pricing tiers |
+| FAQ | `details.faq` | Rules, newcomer questions (no JS needed) |
+| Layout | `.container`, `.section`, `--cream`, `--navy`, `.grid`, `.hero` | Page structure |
+
+**Skill tags must be consistent sitewide:** *Beginner friendly* (green), *All levels* (navy tint) and *Competitive* (red tint).
+
+## Accessibility (non-negotiable)
+
+- Every image gets `alt` text. Decorative ones get `alt=""`.
+- Focus rings stay visible (red, 3px). Don't remove `:focus-visible`.
+- Never use color as the only signal: tags always carry words.
+- Tables use `<th>` headers, and FAQ uses native `<details>`.

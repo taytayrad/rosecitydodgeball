@@ -1,0 +1,91 @@
+/* Rose City Dodgeball — design tokens.
+   Brand colors sampled from assets/rcda-logo.png. Change values here, not in components. */
+
+@import url("https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:ital,wght@0,400;0,500;0,700;1,400&display=swap");
+
+:root {
+  /* ---- Brand (from the logo) ---- */
+  --rose-red: #ce3635;    /* the rose + the ball */
+  --stem-green: #498c53;  /* the stem — decorative only, fails text contrast */
+  --patch-navy: #0e2e43;  /* the outline — our "ink" */
+  --patch-cream: #f0e0c2; /* the patch background */
+
+  /* ---- Scales ---- */
+  --cream-50: #fbf6ec;
+  --cream-100: #f6ecd8;
+  --cream-200: #f0e0c2;
+  --cream-300: #e2cc9f;
+
+  --red-100: #f9dcd6;
+  --red-500: #ce3635;
+  --red-700: #b02a2b; /* hover / red text on cream (6.1:1) */
+
+  --green-100: #dfeedd;
+  --green-500: #498c53;
+  --green-700: #2f6b3a; /* green text & buttons (5.9:1 on cream) */
+
+  --navy-100: #dce5ea;
+  --navy-500: #4a6475; /* muted text (5.8:1 on cream) */
+  --navy-900: #0e2e43;
+
+  /* ---- Semantic roles (use these in components) ---- */
+  --color-bg: var(--cream-50);
+  --color-surface: #fffdf8;
+  --color-surface-alt: var(--cream-100);
+  --color-text: var(--navy-900);
+  --color-text-muted: var(--navy-500);
+  --color-border: var(--navy-900);
+  --color-primary: var(--red-500);       /* main calls to action: Register, Pay */
+  --color-primary-hover: var(--red-700);
+  --color-secondary: var(--green-700);   /* secondary actions, "beginner friendly" */
+  --color-focus: var(--red-500);
+  --color-success-bg: var(--green-100);
+  --color-danger-bg: var(--red-100);
+  --color-info-bg: var(--navy-100);
+
+  /* ---- Type ---- */
+  --font-display: "Lilita One", "Arial Black", system-ui, sans-serif;
+  --font-body: "Rubik", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-xs: 0.8125rem;  /* 13 */
+  --text-sm: 0.9375rem;  /* 15 */
+  --text-md: 1.0625rem;  /* 17 — body */
+  --text-lg: 1.25rem;    /* 20 */
+  --text-xl: 1.625rem;   /* 26 — h3 */
+  --text-2xl: 2.125rem;  /* 34 — h2 */
+  --text-3xl: clamp(2.5rem, 6vw, 4rem); /* h1 / hero */
+
+  --leading-tight: 1.1;
+  --leading-body: 1.6;
+
+  /* ---- Space (4px base) ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  /* ---- Shape: the "patch" look — thick navy outline + hard offset shadow ---- */
+  --border-width: 2px;
+  --border-width-thick: 3px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --shadow-patch: 4px 4px 0 var(--navy-900);
+  --shadow-patch-sm: 2px 2px 0 var(--navy-900);
+  --shadow-patch-lg: 6px 6px 0 var(--navy-900);
+
+  /* ---- Layout & motion ---- */
+  --content-width: 72rem;
+  --reading-width: 42rem;
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration: 150ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --duration: 0ms; }
+}

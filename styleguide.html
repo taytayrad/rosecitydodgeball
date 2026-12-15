@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Style Guide | Rose City Dodgeball</title>
+  <link rel="icon" href="assets/rcda-logo.png">
+  <link rel="stylesheet" href="css/site.css">
+  <style>
+    /* styleguide-only helpers */
+    .swatches { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); }
+    .swatch { border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); overflow: hidden; background: var(--color-surface); font-size: var(--text-xs); }
+    .swatch div { height: 4.5rem; border-bottom: var(--border-width) solid var(--color-border); }
+    .swatch p { margin: 0; padding: var(--space-2) var(--space-3); }
+    .row { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; margin-bottom: var(--space-5); }
+    .sg-section { padding-block: var(--space-7); border-bottom: var(--border-width) dashed var(--cream-300); }
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="#"><img src="assets/rcda-logo.webp" alt="" width="56" height="56">Rose City Dodgeball</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#" aria-current="page">Leagues</a>
+      <a href="#">Events</a>
+      <a href="#">Pricing</a>
+      <a href="#">New Players</a>
+      <a href="#">About</a>
+      <a class="btn btn--sm" href="#">Register</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="container">
+    <div>
+      <p class="eyebrow">Portland, Oregon</p>
+      <h1>Throw hard. <span>Play kind.</span></h1>
+      <p>Competitive dodgeball for everyone in Portland — whether it's your first night on the court or your hundredth tournament.</p>
+      <div class="hero__actions">
+        <a class="btn" href="#">Find a league</a>
+        <a class="btn btn--ghost" href="#">I'm new — where do I start?</a>
+      </div>
+    </div>
+    <img class="hero__logo" src="assets/rcda-logo.webp" alt="Rose City Dodgeball Association logo: a running rose throwing a red dodgeball" width="512" height="522">
+  </div>
+</section>
+
+<div class="container">
+
+<div class="callout" style="margin-top:var(--space-5)"><p class="callout__title">Style guide</p><p>Every component the site uses, in one place. Event names, dates, levels and prices on this page are placeholder examples.</p></div>
+
+<section class="sg-section">
+  <p class="eyebrow">01 · Color</p>
+  <h2>Color</h2>
+  <p>Four colors, all from the logo. Navy is our ink — text and outlines. Red is for the one thing you want people to click. Green says "welcome" and "go".</p>
+  <div class="swatches">
+    <div class="swatch"><div style="background:var(--rose-red)"></div><p><b>Rose Red</b><br>#ce3635 · primary actions</p></div>
+    <div class="swatch"><div style="background:var(--red-700)"></div><p><b>Red 700</b><br>#b02a2b · hover, links</p></div>
+    <div class="swatch"><div style="background:var(--stem-green)"></div><p><b>Stem Green</b><br>#498c53 · decoration only</p></div>
+    <div class="swatch"><div style="background:var(--green-700)"></div><p><b>Green 700</b><br>#2f6b3a · secondary, text</p></div>
+    <div class="swatch"><div style="background:var(--patch-navy)"></div><p><b>Patch Navy</b><br>#0e2e43 · text, borders</p></div>
+    <div class="swatch"><div style="background:var(--navy-500)"></div><p><b>Navy 500</b><br>#4a6475 · muted text</p></div>
+    <div class="swatch"><div style="background:var(--patch-cream)"></div><p><b>Patch Cream</b><br>#f0e0c2 · accents</p></div>
+    <div class="swatch"><div style="background:var(--cream-50)"></div><p><b>Cream 50</b><br>#fbf6ec · page background</p></div>
+  </div>
+</section>
+
+<section class="sg-section">
+  <p class="eyebrow">02 · Type</p>
+  <h2>Typography</h2>
+  <h1>Lilita One — Heading 1</h1>
+  <h2>Heading 2 — Saturday League</h2>
+  <h3>Heading 3 — How subs work</h3>
+  <h4>Heading 4 — What to bring</h4>
+  <p>Body is Rubik at 17px. It's friendly and round like the logo, but stays readable for the stuff that matters: times, addresses, prices and rules. <a href="#">Links are red and underlined.</a></p>
+  <p class="muted">Muted text for secondary details like “Doors open 15 minutes early.”</p>
+</section>
+
+<section class="sg-section">
+  <p class="eyebrow">03 · Actions</p>
+  <h2>Buttons</h2>
+  <div class="row">
+    <a class="btn" href="#">Register now</a>
+    <a class="btn btn--secondary" href="#">Buy an open play pass</a>
+    <a class="btn btn--ghost" href="#">See the rules</a>
+    <a class="btn btn--sm" href="#">Sign up to sub</a>
+    <button class="btn" disabled>Sold out</button>
+  </div>
+  <p class="muted">One red button per screen section. Buttons press "into" the page when clicked.</p>
+</section>
+
+<section class="sg-section">
+  <p class="eyebrow">04 · Labels</p>
+  <h2>Tags &amp; stamps</h2>
+  <div class="row">
+    <span class="tag tag--newbie">Beginner friendly</span>
+    <span class="tag">All levels</span>
+    <span class="tag tag--comp">Competitive</span>
+    <span class="tag tag--full">Full</span>
+  </div>
+  <div class="row">
+    <span class="stamp"><span>2026<small>season</small></span></span>
+    <span class="stamp" style="background:var(--green-700)"><span>Feb 14<small>Tourney</small></span></span>
+  </div>
+  <p class="muted">Tags tell people at a glance if an event is for them. Stamps call out a single key fact — use one per page, max.</p>
+</section>
+
+<section class="sg-section">
+  <p class="eyebrow">05 · Content</p>
+  <h2>Cards</h2>
+  <div class="grid">
+    <a class="card" href="#">
+      <span class="tag tag--newbie">Beginner friendly</span>
+      <h3 style="margin-top:var(--space-3)">Thursday League</h3>
+      <p>Weeknight league with mixed skill levels. Great first league.</p>
+    </a>
+    <a class="card" href="#">
+      <span class="tag tag--comp">Competitive</span>
+      <h3 style="margin-top:var(--space-3)">Saturday League</h3>
+      <p>Faster games, tighter refs. For players who know the rules cold.</p>
+    </a>
+    <a class="card" href="#">
+      <span class="tag">All levels</span>
+      <h3 style="margin-top:var(--space-3)">Open Play</h3>
+      <p>No team needed. Show up, get placed on a team, play.</p>
+    </a>
+  </div>
+</section>
+
+<section class="sg-section">
+  <h2>Callouts</h2>
+  <div class="callout callout--newbie" style="margin-bottom:var(--space-4)">
+    <p class="callout__title">New here? 👋</p>
+    <p>You don't need a team or experience. Come to open play, bring court shoes and water, and we'll get you in a game. <a href="#">Read the newcomer guide</a>.</p>
+  </div>
+  <div class="callout" style="margin-bottom:var(--space-4)">
+    <p class="callout__title">Heads up</p>
+    <p>Sliding scale pricing is available. <a href="#">See how it works</a>.</p>
+  </div>
+  <div class="callout callout--alert">
+    <p class="callout__title">Gym change this week</p>
+    <p>Thursday games are at the backup gym. Check the event page for the address.</p>
+  </div>
+</section>
+
+<section class="sg-section">
+  <h2>Events</h2>
+  <div class="grid">
+    <div class="card event">
+      <div class="event__date"><span>Feb</span><strong>14</strong></div>
+      <div>
+        <h3>Heartbreak Classic</h3>
+        <p class="event__meta">Sat · 10am–5pm · Example Gym</p>
+        <span class="tag tag--comp">Tournament</span>
+      </div>
+    </div>
+    <div class="card event">
+      <div class="event__date"><span>Jan</span><strong>8</strong></div>
+      <div>
+        <h3>Thursday League starts</h3>
+        <p class="event__meta">Thu · 7–9pm · Example Gym</p>
+        <span class="tag tag--newbie">Beginner friendly</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sg-section">
+  <h2>Tables</h2>
+  <div class="table-wrap">
+    <table class="table">
+      <thead><tr><th>Team</th><th class="num">W</th><th class="num">L</th><th class="num">Pts</th></tr></thead>
+      <tbody>
+        <tr><td>Thorny Throwers</td><td class="num">7</td><td class="num">1</td><td class="num">21</td></tr>
+        <tr><td>Petal Pushers</td><td class="num">5</td><td class="num">3</td><td class="num">15</td></tr>
+        <tr><td>Stem Cells</td><td class="num">2</td><td class="num">6</td><td class="num">6</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted" style="margin-top:var(--space-2)">Example data.</p>
+</section>
+
+<section class="sg-section">
+  <h2>FAQ</h2>
+  <details class="faq" open>
+    <summary>Do I need to join with a team?</summary>
+    <p>Nope. Sign up as a free agent and we'll place you on a team.</p>
+  </details>
+  <details class="faq">
+    <summary>What should I wear?</summary>
+    <p>Athletic clothes and clean indoor court shoes.</p>
+  </details>
+</section>
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© Rose City Dodgeball Association · <a href="#">Instagram</a> · <a href="#">Email us</a></p>
+  </div>
+</footer>
+</body>
+</html>
