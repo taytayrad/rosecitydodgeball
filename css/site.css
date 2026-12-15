@@ -247,6 +247,7 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .feature__media .stamp { position: absolute; top: var(--space-4); left: var(--space-4); }
 .feature__body { min-width: 0; padding: var(--space-5); }
 .feature__body > :last-child { margin-bottom: 0; }
+.deadline { color: var(--red-700); font-weight: 700; }
 @media (min-width: 48rem) {
   .feature { grid-template-columns: 2fr 3fr; align-items: center; }
   .feature__media { align-self: stretch; }
