@@ -123,7 +123,7 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
   color: var(--color-text);
   white-space: nowrap;
 }
-/* Chip rules (DESIGN.md): ball type, format or status only; max 2 (3 in an event hero); never a link. */
+/* Chip rules (DESIGN.md): ball type only (Cloth, 7" foam), plus .tag--full; never a link. */
 .tag--full   { background: var(--navy-900); color: var(--cream-50); } /* Full, Closed, Sold out */
 .tag--flag   { background: var(--color-success-bg); position: absolute; top: -0.9rem; right: var(--space-4); transform: rotate(3deg); } /* sticker on a card's top edge, keeps the content below it aligned */
 

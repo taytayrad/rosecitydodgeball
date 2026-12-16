@@ -93,12 +93,11 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 
 **Chip rules.** Chips are overused easily, so:
 
-1. **A chip is a fact players filter by.** Ball type comes first: *Cloth* or *7" foam* (the only two we play; an open play or skills night can show both). Then format (*Tournament*, *League*, *Drop-in*, *Clinic*) and, in an event hero, one status. Dates, days, levels and selling points are plain text.
-2. **Two chips max per item.** An event hero can have three: format, ball, status.
-3. **Don't repeat the title.** No *Tournament* chip on "Heartbreak Classic Tournament", no *League* chip on "Thursday League".
-4. **One look.** All chips are neutral. The only exceptions: `.tag--full` (navy) for *Full*, *Closed* or *Sold out*, and the green `.tag--flag` "Best value" sticker on a price card.
-5. **Under the title, never above it,** in a `.tag-row`. (The event hero is the exception: chips sit above the `h1`.)
-6. **Chips never link.** If it's clickable, make it a button or a text link.
+1. **Chips show ball type only:** *Cloth*, *7" foam*, or both (open play and skills nights can use both). It's what players care about most. Format, dates, days, levels, status and selling points are plain text.
+2. **One exception:** navy `.tag--full` for *Full* or *Sold out*, when an event fills up. The green "Best value" sticker (`.tag--flag`) on a price card is a sticker, not a chip.
+3. **All chips look the same.** Neutral, no color coding.
+4. **Under the title, never above it,** in a `.tag-row`. (The event hero is the exception: chips sit above the `h1`.)
+5. **Chips never link.** If it's clickable, make it a button or a text link.
 
 ## Photography
 
@@ -122,7 +121,7 @@ Every tournament, league and open play night gets one page in `/events`, named l
 4. Paths start with `../` because the page lives in `/events`. Keep them that way.
 5. Link to it from the homepage ("Coming up" and, if it's the featured event, the feature card).
 
-**Status chip** in the hero (one only): *Registration open* or *Closing soon* (neutral), *Sold out* or *Full* (`.tag--full`). After the event, either delete the page or swap the CTA for results and photos.
+**Hero chips:** the ball type, plus `.tag--full` (*Full* or *Sold out*) if it fills up. Put deadlines in the text, not in a chip. After the event, either delete the page or swap the CTA for results and photos.
 
 ## Accessibility (non-negotiable)
 
