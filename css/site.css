@@ -123,10 +123,9 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
   color: var(--color-text);
   white-space: nowrap;
 }
-.tag--newbie { background: var(--color-success-bg); }  /* Beginner friendly */
-.tag--comp   { background: var(--color-danger-bg); }   /* Competitive */
-.tag--full   { background: var(--navy-900); color: var(--cream-50); }
-.tag--flag   { position: absolute; top: -0.9rem; right: var(--space-4); transform: rotate(3deg); } /* sticker on a card's top edge, keeps the content below it aligned */
+/* Chip rules (DESIGN.md): ball type, format or status only; max 2 (3 in an event hero); never a link. */
+.tag--full   { background: var(--navy-900); color: var(--cream-50); } /* Full, Closed, Sold out */
+.tag--flag   { background: var(--color-success-bg); position: absolute; top: -0.9rem; right: var(--space-4); transform: rotate(3deg); } /* sticker on a card's top edge, keeps the content below it aligned */
 
 /* ===== Stamp: round patch for a single key fact ($ price, date) ===== */
 .stamp {
@@ -245,11 +244,12 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 /* ===== Page helpers ===== */
 .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-2) var(--space-5); margin-bottom: var(--space-5); }
 .section-head h2 { margin: 0; }
-:is(.card, .cols) .tag:not(.tag--flag) + h3 { margin-top: var(--space-3); }
 
 /* Quick links bar for returning players */
 .quick-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); padding-block: var(--space-4); }
-.quick-links p { margin: 0 var(--space-2) 0 0; font-weight: 700; }
+.quick-links { gap: var(--space-3) var(--space-5); }
+.quick-links p { margin: 0; font-weight: 700; }
+.quick-links a { font-weight: 500; }
 
 .site-footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-4) var(--space-6); }
 .site-footer ul { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin: 0; padding: 0; list-style: none; }
@@ -284,6 +284,7 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .back-link { display: inline-block; margin-bottom: var(--space-4); color: var(--cream-200); font-weight: 700; text-decoration: none; }
 .back-link:hover { color: var(--cream-50); text-decoration: underline; }
 .tag-row { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3); }
+.tag-row:last-child { margin-bottom: 0; }
 
 /* At a glance: the five facts people scan for */
 .glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(9.5rem, 100%), 1fr)); gap: var(--space-3); margin: 0; }

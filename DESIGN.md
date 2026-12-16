@@ -16,7 +16,7 @@ The look comes straight from our logo, a retro embroidered **patch**: cream back
 ## Principles
 
 1. **Fun on the outside, useful on the inside.** Personality lives in headlines, outlines and the mascot. Times, places, prices and rules are always plain and easy to scan.
-2. **Newcomers first, veterans fast.** Every page answers "can I do this?" for a first-timer (with a "New here?" callout and skill tags). Veterans get what they come back for (schedule, standings, sub signup, pay) within one click of the home page.
+2. **Newcomers first, veterans fast.** Every page answers "can I do this?" for a first-timer (with a "New here?" callout and ball-type chips). Veterans get what they come back for (schedule, standings, sub signup, pay) within one click of the home page.
 3. **One loud thing per section.** Use one red button and one stamp at most. When everything shouts, nothing gets heard.
 4. **Throw hard, play kind.** We take the game seriously and keep it welcoming. Copy and visuals should never feel exclusive or intimidating.
 
@@ -68,7 +68,7 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Button | `.btn`, `--secondary`, `--ghost`, `--sm` | Actions. Red = primary. |
 | Card | `.card` (or `a.card` for clickable) | Things people act on: leagues, offerings, prices. Don't box everything. |
 | Columns | `.cols` | Info people read but don't click (rates, formats). A rule on top instead of a card. |
-| Tag | `.tag`, `--newbie`, `--comp`, `--full` | Skill level / status at a glance |
+| Tag (chip) | `.tag` inside `.tag-row`; `.tag--full` for Full/Closed | Ball type, format or status. See chip rules below. |
 | Stamp | `.stamp` | One key fact (a date, a price). Max ~8 characters on the label. |
 | Callout | `.callout`, `--newbie`, `--alert` | "New here?", notices, gym changes |
 | Event list | `ul.event-list > li.event`: `.event__date`, details `div`, then `.btn` | Upcoming events. One row each; on phones the date becomes a badge. |
@@ -91,7 +91,14 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Mobile menu | `button.menu-toggle` before `nav#main-nav` | Collapses nav under 768px (needs `js/site.js`) |
 | Layout | `.container`, `.section`, `--cream`, `--navy`, `.grid` | Page structure |
 
-**Skill tags must be consistent sitewide:** *Beginner friendly* (green), *All levels* (navy tint) and *Competitive* (red tint).
+**Chip rules.** Chips are overused easily, so:
+
+1. **A chip is a fact players filter by.** Ball type comes first: *Cloth* or *7" foam* (the only two we play; an open play or skills night can show both). Then format (*Tournament*, *League*, *Drop-in*, *Clinic*) and, in an event hero, one status. Dates, days, levels and selling points are plain text.
+2. **Two chips max per item.** An event hero can have three: format, ball, status.
+3. **Don't repeat the title.** No *Tournament* chip on "Heartbreak Classic Tournament", no *League* chip on "Thursday League".
+4. **One look.** All chips are neutral. The only exceptions: `.tag--full` (navy) for *Full*, *Closed* or *Sold out*, and the green `.tag--flag` "Best value" sticker on a price card.
+5. **Under the title, never above it,** in a `.tag-row`. (The event hero is the exception: chips sit above the `h1`.)
+6. **Chips never link.** If it's clickable, make it a button or a text link.
 
 ## Photography
 
@@ -115,7 +122,7 @@ Every tournament, league and open play night gets one page in `/events`, named l
 4. Paths start with `../` because the page lives in `/events`. Keep them that way.
 5. Link to it from the homepage ("Coming up" and, if it's the featured event, the feature card).
 
-**Status tags** in the hero: *Registration open* (green), *Closing soon*, *Sold out* or *Full* (`.tag--full`). After the event, either delete the page or swap the CTA for results and photos.
+**Status chip** in the hero (one only): *Registration open* or *Closing soon* (neutral), *Sold out* or *Full* (`.tag--full`). After the event, either delete the page or swap the CTA for results and photos.
 
 ## Accessibility (non-negotiable)
 
