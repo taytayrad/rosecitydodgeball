@@ -113,6 +113,7 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
   border: var(--border-width) solid var(--color-border);
   border-radius: var(--radius-pill);
   background: var(--color-info-bg);
+  color: var(--color-text);
   white-space: nowrap;
 }
 .tag--newbie { background: var(--color-success-bg); }  /* Beginner friendly */
@@ -255,3 +256,36 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
   .feature__body { padding: var(--space-6); }
 }
 
+
+/* ===== Event pages ===== */
+.hero--event { min-height: min(60vh, 30rem); }
+.hero--event::before { background: linear-gradient(to top, rgb(14 46 67 / 0.95), rgb(14 46 67 / 0.7) 55%, rgb(14 46 67 / 0.35)); }
+@media (max-width: 47.99rem) { .hero--event { padding-top: 10rem; } }
+.back-link { display: inline-block; margin-bottom: var(--space-4); color: var(--cream-200); font-weight: 700; text-decoration: none; }
+.back-link:hover { color: var(--cream-50); text-decoration: underline; }
+.tag-row { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3); }
+
+/* At a glance: the five facts people scan for */
+.glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(9.5rem, 100%), 1fr)); gap: var(--space-3); margin: 0; }
+.glance div { background: var(--color-surface); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); box-shadow: var(--shadow-patch-sm); padding: var(--space-3) var(--space-4); }
+.glance dt { margin-bottom: var(--space-1); color: var(--color-secondary); font: 700 var(--text-xs) / 1.2 var(--font-body); text-transform: uppercase; letter-spacing: 0.1em; }
+.glance dd { margin: 0; font-weight: 500; line-height: 1.4; }
+
+.bullets { margin: 0 0 var(--space-4); padding-left: 1.25em; }
+.bullets li { margin-bottom: var(--space-1); }
+.bullets li::marker { color: var(--color-primary); }
+
+/* Schedule: a timeline with a ball on each stop */
+.schedule { list-style: none; margin: 0 0 var(--space-6); padding: 0; border-left: var(--border-width-thick) solid var(--color-border); }
+.schedule li { position: relative; display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: var(--space-3); padding: var(--space-2) 0 var(--space-2) var(--space-5); }
+.schedule li::before { content: ""; position: absolute; left: -9px; top: 0.85em; width: 15px; height: 15px; border-radius: 50%; background: var(--color-primary); border: var(--border-width) solid var(--color-border); }
+.schedule time { font-weight: 700; font-variant-numeric: tabular-nums; }
+.schedule small { display: block; color: var(--color-text-muted); font-size: var(--text-sm); }
+
+.price { display: block; margin: var(--space-2) 0 var(--space-3); font: var(--text-3xl) / 1 var(--font-display); }
+
+/* Closing call to action, just above the footer */
+.cta-band { background: var(--color-primary); color: var(--cream-50); border-top: var(--border-width-thick) solid var(--color-border); padding-block: var(--space-7); }
+.cta-band .container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-5); }
+.cta-band h2, .cta-band p { margin: 0; }
+.cta-band a:not(.btn) { color: inherit; }

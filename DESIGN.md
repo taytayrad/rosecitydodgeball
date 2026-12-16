@@ -81,6 +81,12 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Stats | `dl.stats` inside `.section--navy` | Big numbers (players, teams, years) |
 | Announcement bar | `p.announce` (first thing in `<body>`, after the skip link) | One time-limited promo, linking straight to registration. Remove when it ends. |
 | Feature | `.feature` + `__media` / `__body`, inside `.section--tight` | The one event we're pushing, right under the hero: name, dates, photo, buttons. Details go on the event page. Remove when it ends. |
+| Event hero | `.hero.hero--event` + `a.back-link` + `.tag-row` | Shorter photo hero for event pages |
+| At a glance | `dl.glance` | When / Where / Format / Cost / Register by, right under the event hero |
+| Bullets | `ul.bullets` | Rules and format details inside cards |
+| Schedule | `h3` per day + `ol.schedule` with `<time>` | Event-day timelines, or one line per week for leagues |
+| Price | `.card` + `span.price` | Ticket or season prices |
+| Closing CTA | `section.cta-band` (between `</main>` and the footer) | Last push to register, with the deadline |
 | Mobile menu | `button.menu-toggle` before `nav#main-nav` | Collapses nav under 768px (needs `js/site.js`) |
 | Layout | `.container`, `.section`, `--cream`, `--navy`, `.grid` | Page structure |
 
@@ -97,6 +103,18 @@ Photos carry the site. Show real league people. Never use stock photos.
 - **Alt text** describes the moment ("A player leaps against the wall to dodge two red balls"), not the file ("IMG_2718").
 - **Prepping a new photo:** export it at 800px and 1920px wide (JPG or WebP, around 50–300 KB), named by subject (`action-…`, `social-…`, `detail-…`). Add a row to `assets/photos/README.md` with its alt text. Use `srcset` with both sizes at their real widths, and add `loading="lazy"` to everything below the hero.
 - **Credit:** if a photographer asks for credit, put it in the photo's page caption or footer. Don't crop out watermarks.
+
+## Making an event page
+
+Every tournament, league and open play night gets one page in `/events`, named like `heartbreak-classic-2027.html`.
+
+1. Copy `events/heartbreak-classic-2027.html` and rename it.
+2. Change everything under an `EDIT` comment: title and description, hero photo, tags, name, dates, the five "at a glance" facts, the registration link (it appears twice) and the deadline.
+3. Delete any `OPTIONAL` section that doesn't apply. A league might drop "Formats"; free open play drops "Pricing".
+4. Paths start with `../` because the page lives in `/events`. Keep them that way.
+5. Link to it from the homepage ("Coming up" and, if it's the featured event, the feature card).
+
+**Status tags** in the hero: *Registration open* (green), *Closing soon*, *Sold out* or *Full* (`.tag--full`). After the event, either delete the page or swap the CTA for results and photos.
 
 ## Accessibility (non-negotiable)
 
