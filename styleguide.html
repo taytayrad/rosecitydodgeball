@@ -153,24 +153,34 @@
 </section>
 
 <section class="sg-section">
-  <h2>Events</h2>
-  <div class="grid">
-    <div class="card event">
+  <h2>Event list</h2>
+  <p>One row per event: date, details, then the button. On phones the date shrinks to a badge and the button drops below.</p>
+  <ul class="event-list">
+    <li class="event">
       <div class="event__date"><span>Feb</span><strong>14</strong></div>
       <div>
         <h3>Heartbreak Classic</h3>
         <p class="event__meta">Sat · 10am–5pm · Example Gym</p>
         <span class="tag tag--comp">Tournament</span>
       </div>
-    </div>
-    <div class="card event">
+      <a class="btn btn--sm" href="#">Register</a>
+    </li>
+    <li class="event">
       <div class="event__date"><span>Jan</span><strong>8</strong></div>
       <div>
         <h3>Thursday League starts</h3>
         <p class="event__meta">Thu · 7–9pm · Example Gym</p>
         <span class="tag tag--newbie">Beginner friendly</span>
       </div>
-    </div>
+      <a class="btn btn--sm" href="#">Register</a>
+    </li>
+  </ul>
+  <h2 style="margin-top:var(--space-7)">Columns</h2>
+  <p>For info people read but don't click: a rule on top instead of a card. Save cards for things people act on.</p>
+  <div class="cols">
+    <div><h3>Community Rate</h3><p>Short text, no box.</p></div>
+    <div><h3>General Rate</h3><p>Use <code>.cols</code> in place of <code>.grid</code>.</p></div>
+    <div><h3>Supporter Rate</h3><p>Same columns, lighter feel.</p></div>
   </div>
 </section>
 
@@ -284,23 +294,48 @@
     <div><dt>Register by</dt><dd>Jan 14</dd></div>
   </dl>
   <h3>Schedule</h3>
-  <ol class="schedule">
-    <li><time>6:45 PM</time><div>Doors open<small>Warm up on court 2</small></div></li>
-    <li><time>7:00 PM</time><div>First games</div></li>
-    <li><time>8:45 PM</time><div>Done for the night</div></li>
-  </ol>
-  <h3>Format card &amp; price card</h3>
-  <div class="grid" style="margin-bottom:var(--space-6)">
-    <div class="card">
+  <p>Wrap each day in <code>.schedule-days</code> so days sit side by side on desktop.</p>
+  <div class="schedule-days">
+    <div>
+      <h4>Thursday</h4>
+      <ol class="schedule">
+        <li><time>6:45 PM</time><div>Doors open<small>Warm up on court 2</small></div></li>
+        <li><time>7:00 PM</time><div>First games</div></li>
+      </ol>
+    </div>
+    <div>
+      <h4>Finals night</h4>
+      <ol class="schedule">
+        <li><time>8:45 PM</time><div>Done for the night</div></li>
+      </ol>
+    </div>
+  </div>
+  <h3>Format columns</h3>
+  <div class="cols" style="margin-bottom:var(--space-6)">
+    <div>
       <span class="tag">Saturday</span>
       <h3>6v6 · Bring your own team</h3>
       <ul class="bullets"><li>Mixed gender</li><li>Up to 10 players per roster</li><li>Double elimination</li></ul>
     </div>
+    <div>
+      <span class="tag">Sunday</span>
+      <h3>3v3 · Bring your own throuple</h3>
+      <ul class="bullets"><li>Up to 5 players per roster</li><li>Double elimination</li></ul>
+    </div>
+  </div>
+  <h3>Price cards</h3>
+  <p>Put a highlight tag on the card's top edge with <code>.tag--flag</code> so every price lines up.</p>
+  <div class="grid" style="margin-block:var(--space-5) var(--space-6)">
     <div class="card">
-      <span class="tag tag--newbie">Best value</span>
+      <span class="tag tag--newbie tag--flag">Best value</span>
       <h3>Both days</h3>
       <span class="price">$80</span>
-      <p>Price cards: <code>.card</code> + <code>.price</code>.</p>
+      <p>Saturday and Sunday.</p>
+    </div>
+    <div class="card">
+      <h3>Saturday only</h3>
+      <span class="price">$55</span>
+      <p><code>.card</code> + <code>.price</code>.</p>
     </div>
   </div>
   <h3>Closing call to action</h3>

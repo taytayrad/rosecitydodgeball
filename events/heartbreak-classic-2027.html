@@ -86,8 +86,8 @@
 <section class="section section--cream">
   <div class="container">
     <h2>Two days, two formats</h2>
-    <div class="grid grid--wide">
-      <div class="card">
+    <div class="cols">
+      <div>
         <span class="tag">Saturday, Feb 13</span>
         <h3>6v6 · Bring your own team</h3>
         <ul class="bullets">
@@ -97,7 +97,7 @@
           <li>Upper and lower division brackets, double elimination</li>
         </ul>
       </div>
-      <div class="card">
+      <div>
         <span class="tag">Sunday, Feb 14</span>
         <h3>3v3 · Bring your own throuple</h3>
         <ul class="bullets">
@@ -111,24 +111,32 @@
   </div>
 </section>
 
-<!-- OPTIONAL: schedule. One <h3> per day. Leagues: one line per week. -->
+<!-- OPTIONAL: schedule. One <div> per day (they sit side by side on desktop). Leagues: one line per week. -->
 <section class="section">
   <div class="container">
     <h2>Schedule</h2>
-    <h3>Friday, Feb 12</h3>
-    <ol class="schedule">
-      <li><time>7:00 PM</time><div>Meet &amp; greet<small>Location TBA</small></div></li>
-    </ol>
-    <h3>Saturday, Feb 13</h3>
-    <ol class="schedule">
-      <li><time>8:00 AM</time><div>Volunteers arrive</div></li>
-      <li><time>9:30 AM</time><div>6v6 tournament begins</div></li>
-    </ol>
-    <h3>Sunday, Feb 14</h3>
-    <ol class="schedule">
-      <li><time>TBA</time><div>3v3 tournament</div></li>
-      <li><time>6:00 PM</time><div>Tournament wraps up</div></li>
-    </ol>
+    <div class="schedule-days">
+      <div>
+        <h3>Friday, Feb 12</h3>
+        <ol class="schedule">
+          <li><time>7:00 PM</time><div>Meet &amp; greet<small>Location TBA</small></div></li>
+        </ol>
+      </div>
+      <div>
+        <h3>Saturday, Feb 13</h3>
+        <ol class="schedule">
+          <li><time>8:00 AM</time><div>Volunteers arrive</div></li>
+          <li><time>9:30 AM</time><div>6v6 tournament begins</div></li>
+        </ol>
+      </div>
+      <div>
+        <h3>Sunday, Feb 14</h3>
+        <ol class="schedule">
+          <li><time>TBA</time><div>3v3 tournament</div></li>
+          <li><time>6:00 PM</time><div>Tournament wraps up</div></li>
+        </ol>
+      </div>
+    </div>
     <p class="muted">Full schedule posted closer to the event.</p>
   </div>
 </section>
@@ -139,7 +147,7 @@
     <h2>Pricing</h2>
     <div class="grid">
       <div class="card">
-        <span class="tag tag--newbie">Best value</span>
+        <span class="tag tag--newbie tag--flag">Best value</span>
         <h3>Both days</h3>
         <span class="price">$80</span>
         <p>Saturday 6v6 and Sunday 3v3.</p>

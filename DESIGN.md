@@ -66,15 +66,16 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Component | Class | Use for |
 |---|---|---|
 | Button | `.btn`, `--secondary`, `--ghost`, `--sm` | Actions. Red = primary. |
-| Card | `.card` (or `a.card` for clickable) | Leagues, offerings, organizers |
+| Card | `.card` (or `a.card` for clickable) | Things people act on: leagues, offerings, prices. Don't box everything. |
+| Columns | `.cols` | Info people read but don't click (rates, formats). A rule on top instead of a card. |
 | Tag | `.tag`, `--newbie`, `--comp`, `--full` | Skill level / status at a glance |
 | Stamp | `.stamp` | One key fact (a date, a price). Max ~8 characters on the label. |
 | Callout | `.callout`, `--newbie`, `--alert` | "New here?", notices, gym changes |
-| Event | `.card.event` + `.event__date` | Event list, calendar |
+| Event list | `ul.event-list > li.event`: `.event__date`, details `div`, then `.btn` | Upcoming events. One row each; on phones the date becomes a badge. |
 | Table | `.table-wrap > .table` | Schedules, standings, pricing tiers |
 | FAQ | `details.faq` | Rules, newcomer questions (no JS needed) |
 | Hero | `.hero` + `img.hero__img` | Top of key pages: full-bleed action photo, headline on a navy fade. Set `style="--focus: 68% center"` on the image to keep the subject in frame on phones. |
-| Photo card | `.card` + `img.card__media` | Leagues, events, recaps |
+| Photo card | `.card` + `img.card__media` (set `--focus` to keep faces in frame) | Leagues, events, recaps. Photo is a short banner on phones. |
 | Photo | `img.photo` | Standalone outlined photo |
 | Split | `.split`, `.split--reverse` | Photo + text side by side; alternate sides down a page |
 | Gallery | `.gallery`, `__item--tall`, `__item--wide` | Photo walls; each tile links to the full image |
@@ -84,8 +85,8 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Event hero | `.hero.hero--event` + `a.back-link` + `.tag-row` | Shorter photo hero for event pages |
 | At a glance | `dl.glance` | When / Where / Format / Cost / Register by, right under the event hero |
 | Bullets | `ul.bullets` | Rules and format details inside cards |
-| Schedule | `h3` per day + `ol.schedule` with `<time>` | Event-day timelines, or one line per week for leagues |
-| Price | `.card` + `span.price` | Ticket or season prices |
+| Schedule | `.schedule-days` > one `div` per day (`h3` + `ol.schedule` with `<time>`) | Event-day timelines (days side by side on desktop), or one line per week for leagues |
+| Price | `.card` + `span.price`; highlight with `.tag.tag--flag` | Ticket or season prices. The flag sits on the card edge so prices line up. |
 | Closing CTA | `section.cta-band` (between `</main>` and the footer) | Last push to register, with the deadline |
 | Mobile menu | `button.menu-toggle` before `nav#main-nav` | Collapses nav under 768px (needs `js/site.js`) |
 | Layout | `.container`, `.section`, `--cream`, `--navy`, `.grid` | Page structure |
