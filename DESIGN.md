@@ -89,6 +89,7 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Bullets | `ul.bullets` | Rules and format details inside cards |
 | Schedule | `.schedule-days` > one `div` per day (`h3` + `ol.schedule` with `<time>`) | Event-day timelines (days side by side on desktop), or one line per week for leagues |
 | Price | `.card` + `span.price`; highlight with `.tag.tag--flag` | Ticket or season prices. The flag sits on the card edge so prices line up. |
+| Price note | `p.price-note` with a bold lead-in | One line each for Supporter and Community under the price cards |
 | Closing CTA | `section.cta-band` (between `</main>` and the footer) | Last push to register, with the deadline |
 | Mobile menu | `button.menu-toggle` before `nav#main-nav` | Collapses nav under 768px (needs `js/site.js`) |
 | Layout | `.container`, `.section`, `--cream`, `--navy`, `.grid` | Page structure |
@@ -131,3 +132,13 @@ Every tournament, league and open play night gets one page in `/events`, named l
 - Focus rings stay visible (red, 3px). Don't remove `:focus-visible`.
 - Never use color as the only signal: tags always carry words.
 - Tables use `<th>` headers, and FAQ uses native `<details>`.
+
+## Presenting the sliding scale
+
+Every league and tournament has three rates, but most players pay General, so show it that way. Never three equal cards.
+
+- **General is the price.** It's the big number on every price card. Label it "General rate".
+- **Supporter is an optional step up.** One line: "Can chip in more? Choose the Supporter rate ($X). It keeps costs low for everyone and makes the community rate possible." Only when the event has a Supporter ticket. Don't publish how many players pick it.
+- **Community is a quiet note.** One line: "Money tight? … usually $15 off. No explanation needed." Easy to find, never the headline.
+- **Homepage:** one line under "Pick your game", linking to the pricing page. The full explanation lives on the pricing page.
+
