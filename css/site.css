@@ -56,7 +56,7 @@ a:hover { color: var(--navy-900); }
 .cols > * { border-top: var(--border-width-thick) solid var(--color-border); padding-top: var(--space-4); }
 .cols > * > :last-child { margin-bottom: 0; }
 /* One gap between a heading and the block under it, on every page */
-:is(h2, p) + :is(.grid, .cols, .event-list, .schedule-days) { margin-top: var(--space-5); }
+:is(h2, p) + :is(.grid, .cols, .event-list, .schedule-days, .steps) { margin-top: var(--space-5); }
 
 /* ===== Header / nav ===== */
 .site-header { background: var(--color-surface); border-bottom: var(--border-width-thick) solid var(--color-border); }
@@ -194,6 +194,7 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .table tbody tr.is-common { background: var(--color-success-bg); } /* the row most people pick */
 :is(h2, p) + .table-wrap { margin-top: var(--space-5); }
 .table-wrap + .price-note { margin-top: var(--space-5); }
+.table-wrap--narrow { max-width: 32rem; } /* short tables (3 columns) read better when the numbers sit close to their labels */
 
 /* Stacked table: on phones each row becomes a block, labeled from data-label */
 @media (max-width: 47.99rem) {
@@ -327,6 +328,13 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .schedule small { display: block; color: var(--color-text-muted); font-size: var(--text-sm); }
 
 .price-note { margin-top: var(--space-5); }
+
+/* Steps: a short numbered how-to. Numbers are red balls, like the schedule. */
+.steps { list-style: none; margin: 0; padding: 0; counter-reset: step; display: grid; gap: var(--space-5) var(--space-6); grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr)); }
+.steps li { counter-increment: step; position: relative; padding-top: 3.75rem; }
+.steps li::before { content: counter(step); position: absolute; top: 0; left: 0; display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: var(--color-primary); color: var(--cream-50); border: var(--border-width) solid var(--color-border); box-shadow: var(--shadow-patch-sm); font: var(--text-xl) / 1 var(--font-display); }
+.steps h3 { font-size: var(--text-lg); margin-bottom: var(--space-2); }
+.steps p { margin: 0; }
 .price { display: block; margin: var(--space-2) 0 var(--space-3); font: var(--text-3xl) / 1 var(--font-display); }
 
 /* Closing call to action, just above the footer */

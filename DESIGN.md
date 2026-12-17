@@ -72,7 +72,7 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Stamp | `.stamp` | One key fact (a date, a price). Max ~8 characters on the label. |
 | Callout | `.callout`, `--newbie`, `--alert` | "New here?", notices, gym changes |
 | Event list | `ul.event-list > li.event`: `.event__date`, details `div`, then `.btn` | Upcoming events. One row each; on phones the date becomes a badge. Link the title when the event has its own page. `li.event--off` (no button) for "No dodgeball · Gym closed". On `events.html`, one `h2` per month. |
-| Table | `.table-wrap > .table`; add `.table--stack` (with `data-label` on each `td`) to stack rows on phones; `tr.is-common` highlights the usual choice | Schedules, standings, comparing options like the pricing rates |
+| Table | `.table-wrap > .table`; add `.table--stack` (with `data-label` on each `td`) to stack rows on phones; `tr.is-common` highlights the usual choice; `.table-wrap--narrow` for short 2–3 column tables | Schedules, standings, comparing options like the pricing rates |
 | FAQ | `details.faq` | Rules, newcomer questions (no JS needed) |
 | Hero | `.hero` + `img.hero__img` | Top of key pages: full-bleed action photo, headline on a navy fade. Set `style="--focus: 68% center"` on the image to keep the subject in frame on phones. |
 | Photo card | `.card` + `img.card__media` (set `--focus` to keep faces in frame) | Leagues, events, recaps. Photo is a short banner on phones. |
@@ -84,6 +84,7 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Feature | `.feature` + `__media` / `__body`, inside `.section--tight` | The one event we're pushing, right under the hero: name, dates, photo, buttons. Details go on the event page. Remove when it ends. |
 | Event hero | `.hero.hero--event` + `a.back-link` + `.tag-row` | Shorter photo hero for event pages |
 | Page hero | `.hero.hero--page` | Same short hero for other inner pages (About) |
+| Steps | `ol.steps > li` (h3 + p) | A short numbered how-to, 3–5 steps (New players: your first night) |
 | Organizer profile | `.people > article.person`: `img.photo.person__photo` (3:4), `.person__head` (h2 + `.person__role`), `.person__bio` | Meet the organizers. Bios stay in the person's own words. |
 | At a glance | `dl.glance` | When / Where / Format / Cost / Register by, right under the event hero |
 | Bullets | `ul.bullets` | Rules and format details inside cards |
