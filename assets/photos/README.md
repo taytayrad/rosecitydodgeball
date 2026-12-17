@@ -42,3 +42,6 @@ Each photo comes in two sizes: `-800` for cards and gallery tiles, and a large o
 | `social-handshakes` | social | 800 / 1600 | Teams line up to high-five after a game |
 | `social-team-pose` | social | 800 / 1600 | A team poses together, each player holding a red dodgeball up to their face |
 | `social-yellow-ball-pose` | social | 800 / 1920 | Four players hold yellow balls up to their faces, hamming it up before the game |
+| `organizer-nick` | portrait 3:4 | 480 / 960 | Nick Keller crouches on a trail with his black and white dog |
+| `organizer-jessica` | portrait 3:4 | 480 / 960 | Jessica Schmeckpeper laughs on a dodgeball court |
+| `organizer-katie` | portrait 3:4 | 480 / 960 | Katie McGuire in a Team USA Dodgeball shirt holds a red ball |

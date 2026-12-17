@@ -278,9 +278,10 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 
 
 /* ===== Event pages ===== */
-.hero--event { min-height: min(60vh, 30rem); }
-.hero--event::before { background: linear-gradient(to top, rgb(14 46 67 / 0.95), rgb(14 46 67 / 0.7) 55%, rgb(14 46 67 / 0.35)); }
-@media (max-width: 47.99rem) { .hero--event { padding-top: 10rem; } }
+/* .hero--page: same short hero for other inner pages (About, etc.) */
+.hero--event, .hero--page { min-height: min(60vh, 30rem); }
+:is(.hero--event, .hero--page)::before { background: linear-gradient(to top, rgb(14 46 67 / 0.95), rgb(14 46 67 / 0.7) 55%, rgb(14 46 67 / 0.35)); }
+@media (max-width: 47.99rem) { .hero--event, .hero--page { padding-top: 10rem; } }
 .back-link { display: inline-block; margin-bottom: var(--space-4); color: var(--cream-200); font-weight: 700; text-decoration: none; }
 .back-link:hover { color: var(--cream-50); text-decoration: underline; }
 .tag-row { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3); }
@@ -312,3 +313,18 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .cta-band .container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-5); }
 .cta-band h2, .cta-band p { margin: 0; }
 .cta-band a:not(.btn) { color: inherit; }
+
+/* ===== People: organizer profiles. Phones: small portrait beside the name. Desktop: portrait column. ===== */
+.people { display: grid; gap: var(--space-7); }
+.people > * + * { border-top: var(--border-width-thick) solid var(--color-border); padding-top: var(--space-7); }
+.person { display: grid; grid-template-columns: 7rem minmax(0, 1fr); grid-template-areas: "photo head" "bio bio"; gap: var(--space-5); align-items: center; }
+.person__photo { grid-area: photo; aspect-ratio: 3 / 4; box-shadow: var(--shadow-patch); }
+.person__head { grid-area: head; }
+.person__head h2 { margin-bottom: var(--space-1); }
+.person__role { margin: 0; color: var(--red-700); font-weight: 700; }
+.person__bio { grid-area: bio; }
+.person__bio > :last-child { margin-bottom: 0; }
+@media (min-width: 48rem) {
+  .person { grid-template-columns: 16rem minmax(0, 1fr); grid-template-areas: "photo head" "photo bio"; grid-template-rows: auto 1fr; column-gap: var(--space-7); align-items: start; }
+  .person__photo { box-shadow: var(--shadow-patch-lg); }
+}

@@ -83,6 +83,8 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Announcement bar | `p.announce` (first thing in `<body>`, after the skip link) | One time-limited promo, linking straight to registration. Remove when it ends. |
 | Feature | `.feature` + `__media` / `__body`, inside `.section--tight` | The one event we're pushing, right under the hero: name, dates, photo, buttons. Details go on the event page. Remove when it ends. |
 | Event hero | `.hero.hero--event` + `a.back-link` + `.tag-row` | Shorter photo hero for event pages |
+| Page hero | `.hero.hero--page` | Same short hero for other inner pages (About) |
+| Organizer profile | `.people > article.person`: `img.photo.person__photo` (3:4), `.person__head` (h2 + `.person__role`), `.person__bio` | Meet the organizers. Bios stay in the person's own words. |
 | At a glance | `dl.glance` | When / Where / Format / Cost / Register by, right under the event hero |
 | Bullets | `ul.bullets` | Rules and format details inside cards |
 | Schedule | `.schedule-days` > one `div` per day (`h3` + `ol.schedule` with `<time>`) | Event-day timelines (days side by side on desktop), or one line per week for leagues |
