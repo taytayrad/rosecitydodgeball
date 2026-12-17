@@ -141,4 +141,5 @@ Every league and tournament has three rates, but most players pay General, so sh
 - **Supporter is an optional step up.** One line: "Can chip in more? Choose the Supporter rate ($X). It keeps costs low for everyone and makes the community rate possible." Only when the event has a Supporter ticket. Don't publish how many players pick it.
 - **Community is a quiet note.** One line: "Money tight? … usually $15 off. No explanation needed." Easy to find, never the headline.
 - **Homepage:** one line under "Pick your game", linking to the pricing page. The full explanation lives on the pricing page.
+- **Pricing page (`pricing.html`):** General rate as a card (`.card.rate-main`), Supporter and Community below it in `.cols`, then the "your rate stays private" note and the FAQ.
 

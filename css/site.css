@@ -307,6 +307,7 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .schedule small { display: block; color: var(--color-text-muted); font-size: var(--text-sm); }
 
 .price-note { margin-top: var(--space-5); }
+.rate-main { margin-block: var(--space-5) var(--space-6); } /* pricing page: General rate leads, the other two follow in .cols */
 .price { display: block; margin: var(--space-2) 0 var(--space-3); font: var(--text-3xl) / 1 var(--font-display); }
 
 /* Closing call to action, just above the footer */
