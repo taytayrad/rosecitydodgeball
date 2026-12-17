@@ -72,7 +72,7 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Stamp | `.stamp` | One key fact (a date, a price). Max ~8 characters on the label. |
 | Callout | `.callout`, `--newbie`, `--alert` | "New here?", notices, gym changes |
 | Event list | `ul.event-list > li.event`: `.event__date`, details `div`, then `.btn` | Upcoming events. One row each; on phones the date becomes a badge. |
-| Table | `.table-wrap > .table` | Schedules, standings, pricing tiers |
+| Table | `.table-wrap > .table`; add `.table--stack` (with `data-label` on each `td`) to stack rows on phones; `tr.is-common` highlights the usual choice | Schedules, standings, comparing options like the pricing rates |
 | FAQ | `details.faq` | Rules, newcomer questions (no JS needed) |
 | Hero | `.hero` + `img.hero__img` | Top of key pages: full-bleed action photo, headline on a navy fade. Set `style="--focus: 68% center"` on the image to keep the subject in frame on phones. |
 | Photo card | `.card` + `img.card__media` (set `--focus` to keep faces in frame) | Leagues, events, recaps. Photo is a short banner on phones. |
@@ -141,5 +141,5 @@ Every league and tournament has three rates, but most players pay General, so sh
 - **Supporter is an optional step up.** One line: "Can chip in more? Choose the Supporter rate ($X). It keeps costs low for everyone and makes the community rate possible." Only when the event has a Supporter ticket. Don't publish how many players pick it.
 - **Community is a quiet note.** One line: "Money tight? … usually $15 off. No explanation needed." Easy to find, never the headline.
 - **Homepage:** one line under "Pick your game", linking to the pricing page. The full explanation lives on the pricing page.
-- **Pricing page (`pricing.html`):** General rate as a card (`.card.rate-main`), Supporter and Community below it in `.cols`, then the "your rate stays private" note and the FAQ.
+- **Pricing page (`pricing.html`):** one comparison table (rate, price, pick it if, what it does), General first and marked *Most common*, then the "your rate stays private" note and the FAQ.
 

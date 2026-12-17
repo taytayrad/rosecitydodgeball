@@ -183,6 +183,21 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .table thead th { background: var(--navy-900); color: var(--cream-50); font-weight: 700; }
 .table tbody tr:nth-child(even) { background: var(--cream-100); }
 .table td.num, .table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.table tbody th { font-family: var(--font-display); font-weight: 400; font-size: var(--text-lg); vertical-align: top; }
+.table tbody th small { display: block; margin-top: var(--space-1); font: 700 var(--text-sm) / 1.3 var(--font-body); color: var(--red-700); white-space: nowrap; } /* sentence case so it never reads as a field label */
+.table td { vertical-align: top; }
+.table tbody tr.is-common { background: var(--color-success-bg); } /* the row most people pick */
+:is(h2, p) + .table-wrap { margin-top: var(--space-5); }
+.table-wrap + .price-note { margin-top: var(--space-5); }
+
+/* Stacked table: on phones each row becomes a block, labeled from data-label */
+@media (max-width: 47.99rem) {
+  .table--stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .table--stack tr { display: block; padding-block: var(--space-3); }
+  .table--stack tr + tr { border-top: var(--border-width) solid var(--color-border); }
+  .table--stack th, .table--stack td { display: block; padding: var(--space-1) var(--space-4); }
+  .table--stack td::before { content: attr(data-label); display: block; color: var(--color-secondary); font: 700 var(--text-xs) / 1.6 var(--font-body); text-transform: uppercase; letter-spacing: 0.08em; }
+}
 
 /* ===== FAQ (native details/summary, no JS) ===== */
 .faq { border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); margin-bottom: var(--space-3); }
@@ -307,7 +322,6 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .schedule small { display: block; color: var(--color-text-muted); font-size: var(--text-sm); }
 
 .price-note { margin-top: var(--space-5); }
-.rate-main { margin-block: var(--space-5) var(--space-6); } /* pricing page: General rate leads, the other two follow in .cols */
 .price { display: block; margin: var(--space-2) 0 var(--space-3); font: var(--text-3xl) / 1 var(--font-display); }
 
 /* Closing call to action, just above the footer */
