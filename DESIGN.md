@@ -71,7 +71,7 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Tag (chip) | `.tag` inside `.tag-row`; `.tag--full` for Full/Closed | Ball type, format or status. See chip rules below. |
 | Stamp | `.stamp` | One key fact (a date, a price). Max ~8 characters on the label. |
 | Callout | `.callout`, `--newbie`, `--alert` | "New here?", notices, gym changes |
-| Event list | `ul.event-list > li.event`: `.event__date`, details `div`, then `.btn` | Upcoming events. One row each; on phones the date becomes a badge. |
+| Event list | `ul.event-list > li.event`: `.event__date`, details `div`, then `.btn` | Upcoming events. One row each; on phones the date becomes a badge. Link the title when the event has its own page. `li.event--off` (no button) for "No dodgeball · Gym closed". On `events.html`, one `h2` per month. |
 | Table | `.table-wrap > .table`; add `.table--stack` (with `data-label` on each `td`) to stack rows on phones; `tr.is-common` highlights the usual choice | Schedules, standings, comparing options like the pricing rates |
 | FAQ | `details.faq` | Rules, newcomer questions (no JS needed) |
 | Hero | `.hero` + `img.hero__img` | Top of key pages: full-bleed action photo, headline on a navy fade. Set `style="--focus: 68% center"` on the image to keep the subject in frame on phones. |

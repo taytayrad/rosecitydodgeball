@@ -164,6 +164,11 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .event__date span { display: block; background: var(--color-primary); color: var(--cream-50); font: 700 var(--text-xs) / 1.8 var(--font-body); text-transform: uppercase; letter-spacing: 0.08em; }
 .event__date strong { display: block; font: var(--text-2xl) / 1.3 var(--font-display); }
 .event h3 { margin-bottom: var(--space-1); }
+.event h3 a { color: inherit; text-decoration-color: var(--color-primary); }
+.event h3 a:hover { color: var(--red-700); }
+.event--off h3, .event--off .event__date strong { color: var(--color-text-muted); }
+.event--off .event__date span { background: var(--navy-500); } /* gym closed: same row, quieter */
+.event-list + h2 { margin-top: var(--space-7); }
 .event__meta { margin: 0 0 var(--space-2); color: var(--color-text-muted); font-size: var(--text-sm); }
 .event-list { list-style: none; margin: 0; padding: 0; background: var(--color-surface); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-patch); }
 .event-list > li { padding: var(--space-4) var(--space-5); }
