@@ -329,6 +329,10 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 
 .price-note { margin-top: var(--space-5); }
 
+/* Leagues page: facts and credits inside a .split */
+.league-facts { margin-block: var(--space-4); grid-template-columns: repeat(2, minmax(0, 1fr)); } /* always 2x2: 4 facts never leave an orphan */
+.league-crew { margin: var(--space-4) 0 0; color: var(--color-text-muted); font-size: var(--text-sm); }
+
 /* Steps: a short numbered how-to. Numbers are red balls, like the schedule. */
 .steps { list-style: none; margin: 0; padding: 0; counter-reset: step; display: grid; gap: var(--space-5) var(--space-6); grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr)); }
 .steps li { counter-increment: step; position: relative; padding-top: 3.75rem; }

@@ -84,6 +84,7 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Feature | `.feature` + `__media` / `__body`, inside `.section--tight` | The one event we're pushing, right under the hero: name, dates, photo, buttons. Details go on the event page. Remove when it ends. |
 | Event hero | `.hero.hero--event` + `a.back-link` + `.tag-row` | Shorter photo hero for event pages |
 | Page hero | `.hero.hero--page` | Same short hero for other inner pages (About) |
+| League section | `.split` with photo + h2, ball chip, `dl.glance.league-facts` (2×2), price note, Register button, `p.league-crew` | One per league on `leagues.html`, with `id="thursday"` / `id="saturday"` |
 | Steps | `ol.steps > li` (h3 + p) | A short numbered how-to, 3–5 steps (New players: your first night) |
 | Organizer profile | `.people > article.person`: `img.photo.person__photo` (3:4), `.person__head` (h2 + `.person__role`), `.person__bio` | Meet the organizers. Bios stay in the person's own words. |
 | At a glance | `dl.glance` | When / Where / Format / Cost / Register by, right under the event hero |
