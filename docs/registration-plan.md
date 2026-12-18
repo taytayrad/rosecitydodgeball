@@ -12,7 +12,7 @@ Why: Nick needs real admin features (registrations, payments, revenue, discount 
 
 | Event | Who buys | Per-ticket info | Special rules |
 |---|---|---|---|
-| **League season** | One buyer, one or more tickets (e.g. you and your husband in one order) | Each ticket has the player's name | No team: captains draft. Each player signs their **own** waiver (see Waivers) |
+| **League season** | One buyer, one or more tickets (e.g. you and your husband in one order) | Each ticket has the player's name | No team: captains draft. Each player accepts the agreements themselves (see Agreements) |
 | **Tournament** | Each player registers on their own | Team: **create a new team** (first player) or **pick an existing team** (everyone after) | Roster caps: 6v6 up to 10 players, 3v3 up to 5 |
 | **Open play** | One player, one night | Name | $5 RSVP, or use a pass (3, 6 or 12 nights) |
 | **Sub fee** | One player, one night | Name, which league, which night | $7 Thursday, $10 Saturday |
@@ -28,8 +28,8 @@ Why: Nick needs real admin features (registrations, payments, revenue, discount 
 | R3 | **Hidden Community ticket** that only appears with a code, so we can share the code privately and nobody has to ask in public |
 | R4 | Discount codes: percent, fixed amount, 100% (for testing and comps); usage limits and expiry dates |
 | R5 | Tournament team: create a new team or join an existing one; enforce roster caps |
-| R6 | Waiver signed by **each player**, not by the buyer for them |
-| R7 | Emergency contact per player |
+| R6 | **Each player** accepts the three agreements (liability release, photography release, code of conduct), not the buyer on their behalf. For a player under 18, a parent or guardian accepts |
+| R7 | A record of who accepted which agreement, which version and when, that Nick can export |
 | R8 | Capacity limit per event |
 | R9 | **Manual orders for Zelle**: Nick adds a player and marks them "Paid by Zelle", so they show up in the same lists and totals |
 | R10 | Admin dashboard: registrations per event, who paid what, payment status (paid, Zelle, unpaid, refunded), total revenue |
@@ -41,11 +41,19 @@ Why: Nick needs real admin features (registrations, payments, revenue, discount 
 
 **Nice to have:** check-in on the day (phone app or a printable sign-in sheet); open play passes with a remaining-nights count; a waitlist when an event is full; automatic reminder emails.
 
-## Waivers
+## Agreements
 
-Each person must sign for themselves. In a league order for two people, the buyer can't sign for their partner. The tool should email each named player a link to fill in their own waiver and emergency contact, and show Nick who hasn't done it yet. If a tool can't do this, the fallback is a separate waiver form and a manual check, which is fragile. Treat it as a must-have.
+Every player must agree to three documents. The full text is in [agreements.md](agreements.md):
 
-Also needed: the waiver text itself. RCDA should confirm the wording (USA Dodgeball or the venue may require specific language).
+1. General Liability Release
+2. Photography Release
+3. Code of Conduct
+
+- **Each player agrees for themselves.** In a league order for two people, the buyer can't accept for their partner. The tool should email each named player a link to accept, and show Nick who hasn't yet. If a tool can't do this, the fallback is a separate form and a manual check, which is fragile. Treat it as a must-have.
+- **Three separate checkboxes**, each with the full text one click away. Not one box for all three.
+- **Minors:** all three documents say a parent or guardian accepts for a player under 18. If under-18s can register, the tool needs an "under 18?" question and the guardian's name.
+- **Versions:** when the wording changes, earlier acceptances should still show the version that player agreed to.
+- **On the website:** publish the Code of Conduct (and ideally all three) on a page, so people can read them before they register.
 
 ## Sliding scale setup
 
@@ -60,8 +68,8 @@ I couldn't check vendor sites from this environment, so treat every feature belo
 
 | Type | Examples | Likely strengths | Likely gap |
 |---|---|---|---|
-| Ticketing | Tito, Ticket Tailor | Good carts, codes, hidden tickets, cheap per-ticket fees, embeddable | Create or join a team (R5), per-player waivers (R6) |
-| Sports registration | Playpass, LeagueApps, TeamSnap, SportsEngine | Teams, rosters, waivers, leagues built in | Higher fees, less control over look; may be more than we need |
+| Ticketing | Tito, Ticket Tailor | Good carts, codes, hidden tickets, cheap per-ticket fees, embeddable | Create or join a team (R5), per-player agreements (R6) |
+| Sports registration | Playpass, LeagueApps, TeamSnap, SportsEngine | Teams, rosters, waivers and agreements, leagues built in | Higher fees, less control over look; may be more than we need |
 
 Score each tool against R1–R15 with a real test: make the Heartbreak setup in test mode, buy as three people on two teams, pay one by "Zelle", apply a community code, refund one, then print the roster.
 
@@ -86,4 +94,5 @@ Score each tool against R1–R15 with a real test: make the Heartbreak setup in 
 2. Refund policy: deadline and fee kept, if any. The tool needs this up front.
 3. Do league registrations need anything else, such as skill level for the draft?
 4. Should open play passes move too, or stay on Wix until a tool handles them well?
-5. Who can see emergency contacts? (Admins only. Don't put them on printed rosters that get left in the gym.)
+5. Can players under 18 register? This decides whether the tool needs guardian fields.
+6. Who can see player emails? (Admins only. Printed rosters show names and teams only.)
