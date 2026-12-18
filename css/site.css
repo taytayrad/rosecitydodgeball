@@ -23,7 +23,7 @@ h1 { font-size: var(--text-3xl); }
 h2 { font-size: var(--text-2xl); }
 h3 { font-size: var(--text-xl); }
 h4 { font-size: var(--text-lg); }
-p { margin: 0 0 var(--space-4); max-width: var(--reading-width); }
+p { margin: 0 0 var(--space-4); max-width: var(--reading-width); text-wrap: pretty; } /* no single stranded word on the last line */
 img { max-width: 100%; height: auto; }
 
 a { color: var(--red-700); text-decoration-thickness: 2px; text-underline-offset: 3px; }
@@ -241,6 +241,7 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 @media (min-width: 48rem) {
   .split { grid-template-columns: 1fr 1fr; gap: var(--space-7); }
   .split--reverse > :first-child { order: 2; }
+  .split--top { align-items: start; } /* tall text beside a photo: line both up at the top */
 }
 
 /* Gallery: each tile links to the full-size image (no lightbox JS). */
