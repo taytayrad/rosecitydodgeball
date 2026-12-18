@@ -228,6 +228,8 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .hero h1 { max-width: 16ch; }
 .hero h1 span { background: var(--color-primary); padding: 0 0.15em; border-radius: var(--radius-sm); box-decoration-break: clone; -webkit-box-decoration-break: clone; } /* red text on navy fails contrast, so red becomes the highlight */
 .hero p { font-size: var(--text-lg); }
+.hero p a, .hero p a:hover { color: inherit; }
+.hero p a:hover { text-decoration-thickness: 3px; }
 .hero .eyebrow { color: var(--cream-200); }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-4); margin-top: var(--space-5); }
 
