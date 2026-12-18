@@ -257,7 +257,7 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .gallery { display: grid; gap: var(--space-3); grid-template-columns: repeat(2, 1fr); grid-auto-rows: 9rem; grid-auto-flow: dense; }
 @media (min-width: 48rem) { .gallery { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 12rem; gap: var(--space-4); } }
 .gallery a { display: block; overflow: hidden; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); box-shadow: var(--shadow-patch-sm); }
-.gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--duration) ease-out; }
+.gallery img { width: 100%; height: 100%; object-fit: cover; object-position: var(--focus, center); transition: transform var(--duration) ease-out; }
 .gallery a:hover img { transform: scale(1.05); }
 .gallery__item--tall { grid-row: span 2; }
 .gallery__item--wide { grid-column: span 2; }
