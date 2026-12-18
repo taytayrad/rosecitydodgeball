@@ -153,9 +153,8 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .callout--newbie { background: var(--color-success-bg); border-left-color: var(--green-700); }
 .callout--alert  { background: var(--color-danger-bg); border-left-color: var(--red-500); }
 
-/* ===== Event row: date | details | button. Stack rows in .event-list. ===== */
-.event { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--space-3) var(--space-5); align-items: center; }
-.event > .btn { justify-self: start; }
+/* ===== Event row: date | details | arrow. The title link covers the row; Register/RSVP live on the event page. ===== */
+.event { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--space-3) var(--space-5); align-items: center; }
 .event__date {
   width: 4.5rem; text-align: center;
   border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md);
@@ -164,21 +163,29 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .event__date span { display: block; background: var(--color-primary); color: var(--cream-50); font: 700 var(--text-xs) / 1.8 var(--font-body); text-transform: uppercase; letter-spacing: 0.08em; }
 .event__date strong { display: block; font: var(--text-2xl) / 1.3 var(--font-display); }
 .event h3 { margin-bottom: var(--space-1); }
-.event h3 a { color: inherit; text-decoration-color: var(--color-primary); }
-.event h3 a:hover { color: var(--red-700); }
-.event--off h3, .event--off .event__date strong { color: var(--color-text-muted); }
-.event--off .event__date span { background: var(--navy-500); } /* gym closed: same row, quieter */
+.event h3 a { color: inherit; text-decoration: none; }
+.event h3 a::after { content: ""; position: absolute; inset: 0; } /* whole row is the link */
+.event h3 a:focus-visible { outline: none; }
+.event:has(h3 a:focus-visible) { outline: 3px solid var(--color-focus); outline-offset: -5px; }
+.event__go { width: 1.75rem; height: 1.75rem; color: var(--navy-500); transition: transform var(--duration) var(--ease-bounce), color var(--duration); }
+.event:hover { background: var(--cream-100); }
+.event:hover h3 a { text-decoration: underline; text-decoration-color: var(--color-primary); }
+.event:hover .event__go { color: var(--color-primary); transform: translateX(4px); }
 .event-list + h2 { margin-top: var(--space-7); }
 .event__meta { margin: 0 0 var(--space-2); color: var(--color-text-muted); font-size: var(--text-sm); }
-.event-list { list-style: none; margin: 0; padding: 0; background: var(--color-surface); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-patch); }
+.event-list { list-style: none; margin: 0; padding: 0; overflow: hidden; background: var(--color-surface); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-patch); }
 .event-list > li { padding: var(--space-4) var(--space-5); }
 .event-list > li + li { border-top: var(--border-width) dashed var(--navy-500); }
+.event-list > .event-note { padding-block: var(--space-3); color: var(--color-text-muted); font-size: var(--text-sm); } /* gym closed: one quiet line */
+.event-note strong { color: var(--color-text); }
 @media (max-width: 47.99rem) {
-  /* phones: date becomes a small badge above the title, button drops below */
-  .event { grid-template-columns: minmax(0, 1fr); gap: var(--space-2); }
-  .event__date { display: inline-flex; width: auto; justify-self: start; }
-  .event__date span { padding: 0 var(--space-2); }
-  .event__date strong { padding: 0 var(--space-2); font: 700 var(--text-sm) / 1.8 var(--font-body); }
+  /* phones: smaller date tile, same three columns */
+  .event { gap: var(--space-2) var(--space-3); align-items: start; }
+  .event-list > li { padding: var(--space-4); }
+  .event__date { width: 3.25rem; }
+  .event__date strong { font-size: var(--text-xl); }
+  .event h3 { font-size: var(--text-lg); }
+  .event__go { width: 1.5rem; height: 1.5rem; align-self: center; }
 }
 
 /* ===== Table (schedules, standings, pricing) ===== */
