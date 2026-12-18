@@ -89,7 +89,7 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Organizer profile | `.people > article.person`: `img.photo.person__photo` (3:4), `.person__head` (h2 + `.person__role`), `.person__bio` | Meet the organizers. Bios stay in the person's own words. |
 | At a glance | `dl.glance` | When / Where / Format / Cost / Register by, right under the event hero |
 | Bullets | `ul.bullets` | Rules and format details inside cards |
-| Schedule | `.schedule-days` > one `div` per day (`h3` + `ol.schedule` with `<time>`) | Event-day timelines (days side by side on desktop), or one line per week for leagues |
+| Schedule | `.schedule-days` > one `div` per day (`h3` + `ol.schedule` with `<time>`) | Event-day timelines (days side by side on desktop), or one line per week for leagues. Start time only; put the end in `<small>Until …</small>` when the next item doesn't show it. `li.is-play` bolds game blocks so they stand out from logistics. Put the format in the day `h3` ("Saturday, Feb 13 · 6v6"). |
 | Price | `.card` + `span.price`; highlight with `.tag.tag--flag` | Ticket or season prices. The flag sits on the card edge so prices line up. |
 | Price note | `p.price-note` with a bold lead-in | One line each for Supporter and Community under the price cards |
 | Closing CTA | `section.cta-band` (between `</main>` and the footer) | Last push to register, with the deadline |

@@ -332,10 +332,12 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .schedule-days { display: grid; gap: var(--space-6); grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); margin-bottom: var(--space-5); }
 .schedule-days .schedule { margin-bottom: 0; }
 .schedule { list-style: none; margin: 0 0 var(--space-6); padding: 0; border-left: var(--border-width-thick) solid var(--color-border); }
-.schedule li { position: relative; display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: var(--space-3); padding: var(--space-2) 0 var(--space-2) var(--space-5); }
+.schedule li { position: relative; display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: var(--space-3); padding: var(--space-2) 0 var(--space-2) var(--space-5); }
 .schedule li::before { content: ""; position: absolute; left: -9px; top: 0.85em; width: 15px; height: 15px; border-radius: 50%; background: var(--color-primary); border: var(--border-width) solid var(--color-border); }
 .schedule time { font-weight: 700; font-variant-numeric: tabular-nums; }
 .schedule small { display: block; color: var(--color-text-muted); font-size: var(--text-sm); }
+.schedule .is-play div { font-weight: 700; } /* game blocks stand out from logistics */
+.schedule .is-play small { font-weight: 400; }
 
 .price-note { margin-top: var(--space-5); }
 
