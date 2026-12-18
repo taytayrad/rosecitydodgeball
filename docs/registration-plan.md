@@ -38,6 +38,7 @@ Why: Nick needs real admin features (registrations, payments, revenue, discount 
 | R13 | Refunds and ticket transfers from the admin |
 | R14 | Payouts straight to RCDA's Stripe; we can pass the ticket fee on to buyers, as Wix does now |
 | R15 | Works on phones; can be embedded or linked from a static site |
+| R16 | **Apple Pay and Google Pay** at checkout, alongside cards. Check that they show up on a real iPhone and Android phone in the trial, not just in settings: wallets can depend on the checkout page (hosted vs embedded) and on verifying our domain |
 
 **Nice to have:** check-in on the day (phone app or a printable sign-in sheet); open play passes with a remaining-nights count; a waitlist when an event is full; automatic reminder emails.
 
@@ -71,11 +72,11 @@ I couldn't check vendor sites from this environment, so treat every feature belo
 | Ticketing | Tito, Ticket Tailor | Good carts, codes, hidden tickets, cheap per-ticket fees, embeddable | Create or join a team (R5), per-player agreements (R6) |
 | Sports registration | Playpass, LeagueApps, TeamSnap, SportsEngine | Teams, rosters, waivers and agreements, leagues built in | Higher fees, less control over look; may be more than we need |
 
-Score each tool against R1–R15 with a real test: make the Heartbreak setup in test mode, buy as three people on two teams, pay one by "Zelle", apply a community code, refund one, then print the roster.
+Score each tool against R1–R16 with a real test: make the Heartbreak setup in test mode, buy as three people on two teams, pay one by "Zelle", apply a community code, refund one, then print the roster.
 
 ## Rollout
 
-1. **Pick the tool.** Trial the 2–3 best fits against R1–R15. Nick makes the call.
+1. **Pick the tool.** Trial the 2–3 best fits against R1–R16. Nick makes the call.
 2. **Connect Stripe.** RCDA's own account; decide who owns the login.
 3. **Pilot one small event.** She/They 3v3 (Mar 18) is a good test: it has teams but few players. Keep Wix as a backup for that event only.
 4. **Website changes.** Swap the Wix links on that event page for the new button or widget. Add a short "How to register" note for tournaments: "First on your team? Create it. Otherwise pick your team."
