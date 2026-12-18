@@ -17,7 +17,6 @@ Each photo comes in two sizes: `-800` for cards and gallery tiles, and a large o
 | `action-court-two` | action | 800 / 1920 | A player in a USA Dodgeball shirt readies a throw on Court 2 |
 | `action-crouch-catch` | action | 800 / 1920 | A crouching player reaches for one of three red balls flying at them |
 | `action-dodge-pair` | action | 640 / 1280 | Two players dodge a green ball near the back line |
-| `action-dodge-wall` | action | 800 / 1600 | A player leaps against the gym wall to dodge two red balls, under a Rose City Dodgeball banner |
 | `action-follow-through` | action | 800 / 1920 | A player in a black tank follows through on a long throw |
 | `action-high-jump` | action | 800 / 1920 | A player leaps high over a yellow ball in front of blue wall pads |
 | `action-jump` | action | 640 / 1280 | Two players jump against the wall as a green ball flies past |
