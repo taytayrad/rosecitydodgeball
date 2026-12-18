@@ -93,7 +93,7 @@ Tints (`--red-100`, `--green-100`, `--navy-100`) are for callout and tag backgro
 | Price | `.card` + `span.price`; highlight with `.tag.tag--flag` | Ticket or season prices. The flag sits on the card edge so prices line up. |
 | Price note | `p.price-note` with a bold lead-in | One line each for Supporter and Community under the price cards |
 | Closing CTA | `section.cta-band` (between `</main>` and the footer) | Last push to register, with the deadline |
-| Mobile menu | `button.menu-toggle` before `nav#main-nav` | Collapses nav under 768px (needs `js/site.js`) |
+| Mobile menu | `button.menu-toggle` before `nav#main-nav` | Collapses nav under 832px (needs `js/site.js`). Nav is text links only: no button. |
 | Layout | `.container`, `.section`, `--cream`, `--navy`, `.grid` | Page structure |
 
 **Chip rules.** Chips are overused easily, so:
