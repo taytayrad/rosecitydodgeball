@@ -171,6 +171,8 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
 .event:hover { background: var(--cream-100); }
 .event:hover h3 a { text-decoration: underline; text-decoration-color: var(--color-primary); }
 .event:hover .event__go { color: var(--color-primary); transform: translateX(4px); }
+.event__cta { display: inline-flex; align-items: center; gap: var(--space-2); font-weight: 700; color: var(--red-700); } /* open play page: row goes straight to that night's RSVP */
+.event__cta .event__go { color: inherit; }
 .event-list + h2 { margin-top: var(--space-7); }
 .event__meta { margin: 0 0 var(--space-2); color: var(--color-text-muted); font-size: var(--text-sm); }
 .event-list { list-style: none; margin: 0; padding: 0; overflow: hidden; background: var(--color-surface); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-patch); }
