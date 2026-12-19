@@ -190,6 +190,10 @@ a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-patch-
   .event__go { width: 1.5rem; height: 1.5rem; align-self: center; }
 }
 
+/* ===== Ticket embed: frame for a third-party ticket widget (Tito) ===== */
+.ticket-embed { max-width: 44rem; margin-top: var(--space-5); padding: var(--space-5); background: var(--color-surface); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-patch); }
+.ticket-embed > :last-child, .ticket-embed tito-widget > p { margin-bottom: 0; }
+
 /* ===== Table (schedules, standings, pricing) ===== */
 .table-wrap { overflow-x: auto; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); }
 .table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }

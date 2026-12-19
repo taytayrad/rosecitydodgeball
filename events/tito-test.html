@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  TITO TEST PAGE: a copy of the Heartbreak page with the Tito ticket widget embedded (see #tickets).
+  Not linked from anywhere. Tickets come from a TEST Tito store. Delete this file when testing is done.
+
+  EVENT PAGE. To make a new one, copy this file into /events and change everything marked EDIT.
+  Sections marked OPTIONAL can be deleted (e.g. a league has no "Formats", open play may have no "Pricing").
+  All paths start with ../ because this file lives in /events.
+-->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex"> <!-- preview only: remove at launch -->
+  <!-- EDIT: title, description, image -->
+  <title>TEST: Tito tickets | Rose City Dodgeball</title>
+  <meta name="description" content="Rose City Dodgeball's Valentine's weekend foam tournament in Portland. Feb 13–14, 2027: 6v6 and 3v3 mixed gender.">
+  <meta property="og:title" content="Heartbreak Classic 2027 | Rose City Dodgeball">
+  <meta property="og:description" content="Valentine's weekend foam tournament in Portland. Feb 13–14, 2027.">
+  <meta property="og:image" content="../assets/photos/action-high-jump-1920.jpg">
+  <link rel="icon" href="../assets/rcda-logo.png">
+  <link rel="stylesheet" href="../css/site.css">
+  <script src="../js/site.js" defer></script>
+  <script src="https://js.tito.io/v2" async></script> <!-- Tito ticket widget -->
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<p class="announce"><strong>Test page</strong> · Tickets here come from a Tito test store. Nothing is real.</p>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html"><img src="../assets/rcda-logo.webp" alt="" width="56" height="56">Rose City Dodgeball</a>
+    <button class="btn btn--ghost btn--sm menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="nav" id="main-nav" aria-label="Main">
+      <a href="../leagues.html">Leagues</a>
+      <a href="../events.html" aria-current="page">Events</a>
+      <a href="../pricing.html">Pricing</a>
+      <a href="../new-players.html">New Players</a>
+      <a href="../about.html">About</a>
+      <a href="https://www.bonfire.com/store/rose-city-dodgeball-1/">Merch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- EDIT: photo, ball type chip (see DESIGN.md chip rules), name, one-line pitch, date/place, registration link and deadline -->
+<section class="hero hero--event">
+  <img class="hero__img" style="--focus: center 10%" src="../assets/photos/action-high-jump-800.jpg" srcset="../assets/photos/action-high-jump-800.jpg 800w, ../assets/photos/action-high-jump-1920.jpg 1920w" sizes="100vw" width="800" height="533" alt="A player leaps high over a yellow ball in front of blue wall pads" fetchpriority="high">
+  <div class="container">
+    <a class="back-link" href="../events.html">← All events</a>
+    <div class="tag-row">
+      <span class="tag">7" foam</span>
+    </div>
+    <h1>Heartbreak Classic 2027</h1>
+    <p><strong>Sat–Sun, Feb 13–14 · Parkrose Middle School, Portland</strong><br>Formerly Love Stings. Spend Valentine's weekend on the court.</p>
+    <div class="hero__actions">
+      <a class="btn" href="#tickets">Get tickets</a>
+    </div>
+  </div>
+</section>
+
+<!-- EDIT: the five facts people scan for. Keep each one short. -->
+<section class="section section--tight" aria-label="At a glance">
+  <div class="container">
+    <dl class="glance">
+      <div><dt>When</dt><dd>Sat, Feb 13, 9:30 AM – Sun, Feb 14, 6:00 PM</dd></div>
+      <div><dt>Where</dt><dd>Parkrose Middle School<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Parkrose+Middle+School+Portland+OR+97220">Map</a></dd></div>
+      <div><dt>Format</dt><dd>Sat 6v6 · Sun 3v3<br>Mixed gender, 7" foam</dd></div>
+      <div><dt>Cost</dt><dd>$35–$80</dd></div>
+      <div><dt>Register by</dt><dd>Sat, Jan 30<br>11:59 PM</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>About the tournament</h2>
+    <p>Love Stings has rebranded: meet the <strong>Heartbreak Classic</strong>. Still mixed gender, still bring your own team, but now with foam balls.</p>
+    <p>It's Valentine's weekend, so don't forget to remind your loved ones where dodgeball falls in your priorities. 🤫</p>
+  </div>
+</section>
+
+<!-- OPTIONAL: formats / divisions. Leagues might use this for "How the season works". -->
+<section class="section section--cream">
+  <div class="container">
+    <h2>Two days, two formats</h2>
+    <div class="cols">
+      <div>
+        <h3>6v6 · Bring your own team</h3>
+        <p class="event__meta">Saturday, Feb 13</p>
+        <ul class="bullets">
+          <li>Mixed gender: 3 men and 3 women, trans or nonbinary players on court</li>
+          <li>Up to 10 players per roster (5 men, 5 WTNB)</li>
+          <li><a href="https://usadodgeball.com/rules">USA Dodgeball rules</a></li>
+          <li>Upper and lower division brackets, double elimination</li>
+        </ul>
+      </div>
+      <div>
+        <h3>3v3 · Bring your own throuple</h3>
+        <p class="event__meta">Sunday, Feb 14</p>
+        <ul class="bullets">
+          <li>No more than 2 of any gender on court</li>
+          <li>Up to 5 players per roster</li>
+          <li>Modified <a href="https://usadodgeball.com/rules">USA Dodgeball rules</a></li>
+          <li>Upper and lower division brackets, double elimination</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPTIONAL: schedule. One <div> per day (they sit side by side on desktop). Leagues: one line per week. -->
+<section class="section">
+  <div class="container">
+    <h2>Schedule</h2>
+    <div class="schedule-days">
+      <div>
+        <h3>Friday, Feb 12</h3>
+        <ol class="schedule">
+          <li><time>7:00 PM</time><div>Meet &amp; greet<small>Until 9:00 PM · Location TBA</small></div></li>
+        </ol>
+      </div>
+      <div>
+        <h3>Saturday, Feb 13 · 6v6</h3>
+        <ol class="schedule">
+          <li><time>8:00 AM</time><div>Volunteers arrive</div></li>
+          <li><time>8:30 AM</time><div>Doors open</div></li>
+          <li><time>9:00 AM</time><div>Captains’ meeting</div></li>
+          <li class="is-play"><time>9:30 AM</time><div>Round robin, part 1</div></li>
+          <li><time>1:00 PM</time><div>Lunch</div></li>
+          <li class="is-play"><time>1:30 PM</time><div>Round robin, part 2</div></li>
+          <li><time>3:00 PM</time><div>Group photo, submit scores</div></li>
+          <li><time>3:15 PM</time><div>Bracket format review</div></li>
+          <li class="is-play"><time>3:30 PM</time><div>Brackets<small>Until 6:30 PM</small></div></li>
+          <li><time>8:30 PM</time><div>After party<small>Until 11:30 PM · Location TBA</small></div></li>
+        </ol>
+      </div>
+      <div>
+        <h3>Sunday, Feb 14 · 3v3</h3>
+        <ol class="schedule">
+          <li><time>9:30 AM</time><div>Doors open</div></li>
+          <li><time>10:00 AM</time><div>Captains’ meeting</div></li>
+          <li class="is-play"><time>10:30 AM</time><div>Round robin, part 1</div></li>
+          <li><time>12:30 PM</time><div>Lunch</div></li>
+          <li class="is-play"><time>1:00 PM</time><div>Round robin, part 2</div></li>
+          <li><time>2:30 PM</time><div>Group photo, submit scores</div></li>
+          <li><time>2:45 PM</time><div>Bracket format review</div></li>
+          <li class="is-play"><time>3:00 PM</time><div>Brackets<small>Until 5:30 PM</small></div></li>
+          <li><time>5:30 PM</time><div>Teardown, large gym<small>Until 6:00 PM</small></div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPTIONAL: pricing. Delete for free events. -->
+<section class="section section--cream">
+  <div class="container">
+    <h2>Pricing</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="tag tag--flag">Best value</span>
+        <h3>Both days</h3>
+        <span class="price">$80</span>
+        <p>Saturday 6v6 and Sunday 3v3.</p>
+      </div>
+      <div class="card">
+        <h3>Saturday only</h3>
+        <span class="price">$55</span>
+        <p>6v6 tournament.</p>
+      </div>
+      <div class="card">
+        <h3>Sunday only</h3>
+        <span class="price">$35</span>
+        <p>3v3 tournament.</p>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:var(--space-4)">General rate. Plus a small ticket fee at checkout ($0.88–$2.00).</p>
+    <!-- OPTIONAL: if the event has a Supporter ticket, add: <p class="price-note"><strong>Can chip in more?</strong> Choose the Supporter rate ($X). It keeps costs low for everyone and makes the community rate possible.</p> -->
+    <p class="price-note"><strong>Money tight?</strong> Choose the <strong>Community Rate Request</strong> ticket when you register, usually $15 off. No explanation needed. <a href="../pricing.html">How our pricing works</a></p>
+    <div class="callout">
+      <p class="callout__title">Skip the fees with Zelle</p>
+      <p>Avoid website fees by sending Zelle payments to <a href="mailto:admin@rosecitydodgeball.com">admin@rosecitydodgeball.com</a>. Select the <strong>manual payment</strong> option when registering on our website, then send your payment through Zelle using your banking app.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Tickets: Tito widget. The link inside shows only if the widget doesn't load. -->
+<section class="section" id="tickets">
+  <div class="container">
+    <h2>Get tickets</h2>
+    <p>Pick your tickets and check out right here.</p>
+    <div class="ticket-embed">
+      <tito-widget event="taylors-dodgeball-test/taylors-event-test">
+        <p>Tickets not showing? <a href="https://ti.to/taylors-dodgeball-test/taylors-event-test">Open the ticket page</a>.</p>
+      </tito-widget>
+    </div>
+  </div>
+</section>
+
+<!-- EDIT: questions people actually ask about this event -->
+<section class="section">
+  <div class="container">
+    <h2>Questions</h2>
+    <details class="faq">
+      <summary>What do BYOT and "bring your own throuple" mean?</summary>
+      <p>You register as a team. Saturday is bring your own team (up to 10 players). Sunday is bring your own group of three (up to 5 on the roster).</p>
+    </details>
+    <details class="faq">
+      <summary>What does WTNB mean?</summary>
+      <p>Women, trans and nonbinary players. Saturday's mixed gender format puts 3 men and 3 WTNB players on court.</p>
+    </details>
+    <details class="faq">
+      <summary>Can I play both days?</summary>
+      <p>Yes. The "Both days" ticket covers Saturday and Sunday for $80.</p>
+    </details>
+    <details class="faq">
+      <summary>How do the brackets work?</summary>
+      <p>Teams are split into upper and lower divisions, so you play teams near your level. Both are double elimination: you're out after two losses.</p>
+    </details>
+    <details class="faq">
+      <summary>Is there a social?</summary>
+      <p>Yes! There's a meet &amp; greet on Friday, Feb 12 from 7–9 PM. Location TBA.</p>
+    </details>
+    <p>Something else? Email <a href="mailto:admin@rosecitydodgeball.com">admin@rosecitydodgeball.com</a>.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- EDIT: deadline and registration link -->
+<section class="cta-band" aria-label="Register">
+  <div class="container">
+    <div>
+      <h2>Ready to play?</h2>
+      <p>Registration closes Saturday, Jan 30 at 11:59 PM.</p>
+    </div>
+    <a class="btn btn--ghost" href="#tickets">Get tickets</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Rose City Dodgeball Association · Portland, Oregon</p>
+    <ul>
+      <li><a href="https://www.bonfire.com/store/rose-city-dodgeball-1/">Merch store</a></li>
+      <li><a href="https://www.instagram.com/rcdadodgeball/">Instagram</a></li>
+      <li><a href="mailto:admin@rosecitydodgeball.com">admin@rosecitydodgeball.com</a></li>
+      <li><a href="https://dodgeballpdx.com/">Our sister league: Dodgeball PDX</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
