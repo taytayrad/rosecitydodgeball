@@ -2,6 +2,8 @@
 
 Status: draft for review by Nick (League Director). Nothing here is built yet.
 
+> **Update:** player accounts are now wanted. See [player-accounts-plan.md](player-accounts-plan.md). It moves league registration platforms to the front of the vendor shortlist and pauses moving real events to Tito.
+
 ## Decision
 
 Use a **hosted registration tool** embedded on our event pages, paying into **RCDA's own Stripe account**. We don't build a cart, database or admin dashboard ourselves. The website stays plain HTML: each event page gets a "Get tickets" button or embedded widget, and no player data is stored on our site.
