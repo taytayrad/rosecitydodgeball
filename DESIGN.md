@@ -145,3 +145,11 @@ Every league and tournament has three rates, but most players pay General, so sh
 - **Homepage:** one line under "Pick your game", linking to the pricing page. The full explanation lives on the pricing page.
 - **Pricing page (`pricing.html`):** one comparison table (rate, price, pick it if, what it does), General first and marked *Most common*, then the "your rate stays private" note and the FAQ.
 
+
+## One home for each price
+
+Each price is written on one page only; every other page links to it.
+
+- **Open play** (per night and passes): `events/open-play.html#prices`. Other pages say "Pay for one night, or save with a pass" and link there.
+- **League and tournament rates:** that event's page (or the league section on `leagues.html`).
+- **How the sliding scale works:** `pricing.html`.
